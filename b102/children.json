@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-11-29T07:59:55.909Z",
+  "updated_at": "2026-11-29T17:38:01.176Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -5923,6 +5923,13 @@
       "channel": "btf2:davidwise01/regular-languages",
       "observer": "FORMIC-d8fc92d6091d904d",
       "url": "https://github.com/DavidWise01/regular-languages",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/reincarnation",
+      "channel": "btf2:davidwise01/reincarnation",
+      "observer": "FORMIC-81eebb913508cb0d",
+      "url": "https://github.com/DavidWise01/reincarnation",
       "presence": "RESERVED"
     },
     {
@@ -15124,8 +15131,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2160,
-  "new_children_this_run": 0,
-  "discovery_events": 2160,
+  "first_seen_total": 2161,
+  "new_children_this_run": 1,
+  "discovery_events": 2161,
   "note": "A child identity is not a continuously executing AI process."
 }
