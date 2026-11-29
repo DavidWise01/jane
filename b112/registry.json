@@ -1,10 +1,10 @@
 {
   "schema": "JANE_B112_FORMIC_HEX_V1",
-  "generated_at": "2026-11-29T20:45:53.233Z",
+  "generated_at": "2026-11-29T20:59:20.281Z",
   "source": "btf2/catalog.json",
   "source_count": 2161,
   "member_count": 2161,
-  "new_assignments": 1,
+  "new_assignments": 0,
   "radius_bound": 27,
   "sector_counts": [
     721,
