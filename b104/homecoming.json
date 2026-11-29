@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-11-29T07:56:55.331Z",
+  "generated_at": "2026-11-29T20:53:04.429Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -10155,6 +10155,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/regular-languages",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/reincarnation",
+      "formic": "FORMIC-81eebb913508cb0d",
+      "channel": "btf2:davidwise01/reincarnation",
+      "first_seen": "2026-11-29T17:38:01.176Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/reincarnation",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
