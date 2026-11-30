@@ -1,11 +1,11 @@
 {
   "schema": "JANE_B115_TEACHING_MEMORY_V1",
-  "generated_at": "2026-11-29T20:49:14.070Z",
+  "generated_at": "2026-11-30T08:54:50.163Z",
   "source": "b114/lessons.json",
   "evidence_scope": "PUBLIC_GITHUB_METADATA_ONLY",
   "family_registry_available": true,
   "lesson_count": 3,
-  "suggestion_count": 325,
+  "suggestion_count": 326,
   "cards": [
     {
       "lesson_id": "LESSON-5c192149cdeec9de24d2",
@@ -2648,6 +2648,14 @@
       "channel": "btf2:davidwise01/red-hat",
       "generation": "ARRIVAL_2026-11-03",
       "lesson_id": "LESSON-2d0c3b2e0ff45ea3664f",
+      "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
+      "mode": "AVAILABLE_NOT_SENT"
+    },
+    {
+      "repo": "DavidWise01/reincarnation",
+      "channel": "btf2:davidwise01/reincarnation",
+      "generation": "ARRIVAL_2026-11-29",
+      "lesson_id": "LESSON-86d197baf4ac020bee9b",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
