@@ -1,12 +1,12 @@
 {
   "schema": "HON184_B89_V1",
   "mission": "HEGEMON M001 / Internet Time Dilation",
-  "generated_at": "2026-11-30T22:42:01.137Z",
+  "generated_at": "2026-12-02T07:02:09.686Z",
   "status": "DERIVED_GITHUB_PUBLIC_METADATA",
   "slot_count": 184,
   "pin_count": 2162,
   "collision_slots": 184,
-  "unknown_count": 225,
+  "unknown_count": 1,
   "source": "BTF2 PUBLIC CATALOG",
   "pins": [
     {
@@ -16,7 +16,7 @@
       "agent_id": "FORMIC-e29277b24746da8a",
       "hon184_slot": 155,
       "band": "N",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -27,7 +27,7 @@
       "agent_id": "FORMIC-3c79b3128b478c4a",
       "hon184_slot": 91,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -1743,7 +1743,7 @@
       "agent_id": "FORMIC-6639770fc4a9b265",
       "hon184_slot": 144,
       "band": "N",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -5681,7 +5681,7 @@
       "agent_id": "FORMIC-f65eef29c1117a30",
       "hon184_slot": 82,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -7760,7 +7760,7 @@
       "agent_id": "FORMIC-ca798993fa8efc42",
       "hon184_slot": 156,
       "band": "N",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -8024,7 +8024,7 @@
       "agent_id": "FORMIC-c07172c062fcde7f",
       "hon184_slot": 89,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -8552,7 +8552,7 @@
       "agent_id": "FORMIC-77b43b1da3c3cd8a",
       "hon184_slot": 118,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -9069,7 +9069,7 @@
       "agent_id": "FORMIC-95c933c6a0a1c6a4",
       "hon184_slot": 135,
       "band": "N",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -10664,7 +10664,7 @@
       "agent_id": "FORMIC-7edffc52b1d8fa78",
       "hon184_slot": 107,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -13656,7 +13656,7 @@
       "agent_id": "FORMIC-3e5b67e57d14c111",
       "hon184_slot": 134,
       "band": "N",
-      "observation_status": "UNCHANGED",
+      "observation_status": "UNKNOWN",
       "archived": false,
       "fork": false
     },
@@ -21312,7 +21312,7 @@
       "agent_id": "FORMIC-a533ecf8c95b65bf",
       "hon184_slot": 121,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21334,7 +21334,7 @@
       "agent_id": "FORMIC-60ffe95e97fe02c3",
       "hon184_slot": 23,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21345,7 +21345,7 @@
       "agent_id": "FORMIC-f33db1f840d0e0ab",
       "hon184_slot": 1,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21356,7 +21356,7 @@
       "agent_id": "FORMIC-fef58478b69b8012",
       "hon184_slot": 81,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21367,7 +21367,7 @@
       "agent_id": "FORMIC-15df4a2864950313",
       "hon184_slot": 169,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21378,7 +21378,7 @@
       "agent_id": "FORMIC-67dc06db13e9dbc9",
       "hon184_slot": 100,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21389,7 +21389,7 @@
       "agent_id": "FORMIC-65825ebd1d67d890",
       "hon184_slot": 22,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21400,7 +21400,7 @@
       "agent_id": "FORMIC-f1c849ec12b5aa3f",
       "hon184_slot": 69,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21411,7 +21411,7 @@
       "agent_id": "FORMIC-d3bcc29522dd2c67",
       "hon184_slot": 94,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21422,7 +21422,7 @@
       "agent_id": "FORMIC-f8fb23f18c58257b",
       "hon184_slot": 10,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21433,7 +21433,7 @@
       "agent_id": "FORMIC-3da7b1d164202d8d",
       "hon184_slot": 50,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21444,7 +21444,7 @@
       "agent_id": "FORMIC-08b6472e2a027ff9",
       "hon184_slot": 159,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21455,7 +21455,7 @@
       "agent_id": "FORMIC-0b28bd680caf76fb",
       "hon184_slot": 41,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21466,7 +21466,7 @@
       "agent_id": "FORMIC-b927a7877e70c76c",
       "hon184_slot": 72,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21477,7 +21477,7 @@
       "agent_id": "FORMIC-e31f40575861b457",
       "hon184_slot": 64,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21488,7 +21488,7 @@
       "agent_id": "FORMIC-72222a780043af16",
       "hon184_slot": 89,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21499,7 +21499,7 @@
       "agent_id": "FORMIC-1713c762fb6bee10",
       "hon184_slot": 131,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21510,7 +21510,7 @@
       "agent_id": "FORMIC-642f0dd299242dbd",
       "hon184_slot": 107,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21521,7 +21521,7 @@
       "agent_id": "FORMIC-953ef0a0ee7de7de",
       "hon184_slot": 57,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21532,7 +21532,7 @@
       "agent_id": "FORMIC-e8471fd62006dac7",
       "hon184_slot": 127,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21543,7 +21543,7 @@
       "agent_id": "FORMIC-ef05dfc3c5155f81",
       "hon184_slot": 164,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21554,7 +21554,7 @@
       "agent_id": "FORMIC-f88040bb0ab0962e",
       "hon184_slot": 132,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21565,7 +21565,7 @@
       "agent_id": "FORMIC-2bdebc897904040a",
       "hon184_slot": 66,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21576,7 +21576,7 @@
       "agent_id": "FORMIC-6768bcd0217195b4",
       "hon184_slot": 97,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21587,7 +21587,7 @@
       "agent_id": "FORMIC-3545cc996c7a72ea",
       "hon184_slot": 58,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21598,7 +21598,7 @@
       "agent_id": "FORMIC-eb86e39954d98989",
       "hon184_slot": 106,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21609,7 +21609,7 @@
       "agent_id": "FORMIC-92f0dea4a3b868d0",
       "hon184_slot": 125,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21620,7 +21620,7 @@
       "agent_id": "FORMIC-ae477ffb4d232853",
       "hon184_slot": 36,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21631,7 +21631,7 @@
       "agent_id": "FORMIC-028d417f1e02f223",
       "hon184_slot": 128,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21642,7 +21642,7 @@
       "agent_id": "FORMIC-59abf6ba66806519",
       "hon184_slot": 83,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21653,7 +21653,7 @@
       "agent_id": "FORMIC-28bf353afde49327",
       "hon184_slot": 27,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21664,7 +21664,7 @@
       "agent_id": "FORMIC-89041d796df66c8d",
       "hon184_slot": 34,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21675,7 +21675,7 @@
       "agent_id": "FORMIC-d7b4fd7fdb1a7782",
       "hon184_slot": 32,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21686,7 +21686,7 @@
       "agent_id": "FORMIC-752cbe7af6470946",
       "hon184_slot": 131,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21697,7 +21697,7 @@
       "agent_id": "FORMIC-544191ce665a7569",
       "hon184_slot": 183,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21708,7 +21708,7 @@
       "agent_id": "FORMIC-4c8ca090fcebf1d2",
       "hon184_slot": 73,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21719,7 +21719,7 @@
       "agent_id": "FORMIC-1a9b5411169942da",
       "hon184_slot": 90,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21730,7 +21730,7 @@
       "agent_id": "FORMIC-c480dfb59d481296",
       "hon184_slot": 142,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21741,7 +21741,7 @@
       "agent_id": "FORMIC-81e6c433f040e5f0",
       "hon184_slot": 52,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21752,7 +21752,7 @@
       "agent_id": "FORMIC-a3cb25fba700aa3e",
       "hon184_slot": 36,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21763,7 +21763,7 @@
       "agent_id": "FORMIC-a4b3e42581232145",
       "hon184_slot": 22,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21774,7 +21774,7 @@
       "agent_id": "FORMIC-86d23a51ca1c266a",
       "hon184_slot": 106,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21785,7 +21785,7 @@
       "agent_id": "FORMIC-edd26c6c73abc148",
       "hon184_slot": 5,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21796,7 +21796,7 @@
       "agent_id": "FORMIC-6fa635aed2976a23",
       "hon184_slot": 87,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21807,7 +21807,7 @@
       "agent_id": "FORMIC-4f0644eb0b44e65d",
       "hon184_slot": 28,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21818,7 +21818,7 @@
       "agent_id": "FORMIC-2bc939f5375c144e",
       "hon184_slot": 6,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21829,7 +21829,7 @@
       "agent_id": "FORMIC-ee47f35c1a432dc3",
       "hon184_slot": 21,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21840,7 +21840,7 @@
       "agent_id": "FORMIC-fd48d1f7a4743071",
       "hon184_slot": 120,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21851,7 +21851,7 @@
       "agent_id": "FORMIC-300f37feb429428a",
       "hon184_slot": 103,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21862,7 +21862,7 @@
       "agent_id": "FORMIC-9b56e036723fa589",
       "hon184_slot": 143,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21873,7 +21873,7 @@
       "agent_id": "FORMIC-1d18bb0f6f7d11a0",
       "hon184_slot": 104,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21884,7 +21884,7 @@
       "agent_id": "FORMIC-61dd493b467aa77d",
       "hon184_slot": 172,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21895,7 +21895,7 @@
       "agent_id": "FORMIC-c365fedcb630e676",
       "hon184_slot": 165,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21906,7 +21906,7 @@
       "agent_id": "FORMIC-030f4798a51c4211",
       "hon184_slot": 145,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21917,7 +21917,7 @@
       "agent_id": "FORMIC-be47a51bbf936c16",
       "hon184_slot": 36,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21928,7 +21928,7 @@
       "agent_id": "FORMIC-afa84f1bc7832ac9",
       "hon184_slot": 108,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21939,7 +21939,7 @@
       "agent_id": "FORMIC-e1ce37c5e9b01a09",
       "hon184_slot": 150,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21950,7 +21950,7 @@
       "agent_id": "FORMIC-31476c352959b076",
       "hon184_slot": 86,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21961,7 +21961,7 @@
       "agent_id": "FORMIC-96c63fb32528d38e",
       "hon184_slot": 60,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21972,7 +21972,7 @@
       "agent_id": "FORMIC-61f36a646aa1e8a9",
       "hon184_slot": 165,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21983,7 +21983,7 @@
       "agent_id": "FORMIC-a746dda012ee6c34",
       "hon184_slot": 121,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -21994,7 +21994,7 @@
       "agent_id": "FORMIC-ab62c09d49c6b677",
       "hon184_slot": 46,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22005,7 +22005,7 @@
       "agent_id": "FORMIC-5a2c3e10afa35945",
       "hon184_slot": 177,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22016,7 +22016,7 @@
       "agent_id": "FORMIC-698214ff07939edc",
       "hon184_slot": 112,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22027,7 +22027,7 @@
       "agent_id": "FORMIC-6da94973c63b6003",
       "hon184_slot": 84,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22038,7 +22038,7 @@
       "agent_id": "FORMIC-918ce586772f3ae1",
       "hon184_slot": 63,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22049,7 +22049,7 @@
       "agent_id": "FORMIC-88adc63591e6c0b4",
       "hon184_slot": 150,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22060,7 +22060,7 @@
       "agent_id": "FORMIC-c63659087937bd4e",
       "hon184_slot": 105,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22071,7 +22071,7 @@
       "agent_id": "FORMIC-37e5b5ad52af2ed8",
       "hon184_slot": 54,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22082,7 +22082,7 @@
       "agent_id": "FORMIC-000a9ebac15225a1",
       "hon184_slot": 107,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22093,7 +22093,7 @@
       "agent_id": "FORMIC-3d80ed22f24b97ff",
       "hon184_slot": 3,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22104,7 +22104,7 @@
       "agent_id": "FORMIC-136cd4dbf2d6c77f",
       "hon184_slot": 156,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22115,7 +22115,7 @@
       "agent_id": "FORMIC-16d448b8c4425409",
       "hon184_slot": 97,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22126,7 +22126,7 @@
       "agent_id": "FORMIC-a925d0cc340f2a8a",
       "hon184_slot": 21,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22137,7 +22137,7 @@
       "agent_id": "FORMIC-f61e7cf2b9428dd2",
       "hon184_slot": 75,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22148,7 +22148,7 @@
       "agent_id": "FORMIC-18279cb6d2a31aa9",
       "hon184_slot": 63,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22159,7 +22159,7 @@
       "agent_id": "FORMIC-3aef8bfd1f64dc80",
       "hon184_slot": 110,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22170,7 +22170,7 @@
       "agent_id": "FORMIC-b1b5398917cbc805",
       "hon184_slot": 162,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22181,7 +22181,7 @@
       "agent_id": "FORMIC-48879877a53b3942",
       "hon184_slot": 32,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22192,7 +22192,7 @@
       "agent_id": "FORMIC-1265cf9f911909a0",
       "hon184_slot": 152,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22203,7 +22203,7 @@
       "agent_id": "FORMIC-a6f4339b1d115823",
       "hon184_slot": 156,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22214,7 +22214,7 @@
       "agent_id": "FORMIC-cf24097a2a46d9f1",
       "hon184_slot": 83,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22225,7 +22225,7 @@
       "agent_id": "FORMIC-1470868e0e2f908d",
       "hon184_slot": 23,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22236,7 +22236,7 @@
       "agent_id": "FORMIC-95f1bbd03f4a02ec",
       "hon184_slot": 177,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22247,7 +22247,7 @@
       "agent_id": "FORMIC-68dc4ef13ed931c2",
       "hon184_slot": 66,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22258,7 +22258,7 @@
       "agent_id": "FORMIC-eb7143e02f42d384",
       "hon184_slot": 129,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22269,7 +22269,7 @@
       "agent_id": "FORMIC-929923e394db0c7c",
       "hon184_slot": 132,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22280,7 +22280,7 @@
       "agent_id": "FORMIC-58d7ffdd8d46096d",
       "hon184_slot": 54,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22291,7 +22291,7 @@
       "agent_id": "FORMIC-a1d9f469504d3e74",
       "hon184_slot": 146,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22302,7 +22302,7 @@
       "agent_id": "FORMIC-ac1a447fd683f4f1",
       "hon184_slot": 104,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22313,7 +22313,7 @@
       "agent_id": "FORMIC-9fc5176a65e06f62",
       "hon184_slot": 147,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22324,7 +22324,7 @@
       "agent_id": "FORMIC-f13dc41fa89cc92a",
       "hon184_slot": 40,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22335,7 +22335,7 @@
       "agent_id": "FORMIC-ff12c6224c726fd5",
       "hon184_slot": 155,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22346,7 +22346,7 @@
       "agent_id": "FORMIC-4fbdba0f9f7a49c8",
       "hon184_slot": 176,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22357,7 +22357,7 @@
       "agent_id": "FORMIC-a1fc3b95ca060a85",
       "hon184_slot": 134,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22368,7 +22368,7 @@
       "agent_id": "FORMIC-a3a198df1109801b",
       "hon184_slot": 136,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22379,7 +22379,7 @@
       "agent_id": "FORMIC-53c4bb0e0ba92892",
       "hon184_slot": 119,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22390,7 +22390,7 @@
       "agent_id": "FORMIC-d10b7bb9f487daac",
       "hon184_slot": 18,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22401,7 +22401,7 @@
       "agent_id": "FORMIC-05f47547358773d7",
       "hon184_slot": 40,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22412,7 +22412,7 @@
       "agent_id": "FORMIC-c12ed890a380070e",
       "hon184_slot": 1,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22423,7 +22423,7 @@
       "agent_id": "FORMIC-607d8a5dc8701f3e",
       "hon184_slot": 62,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22434,7 +22434,7 @@
       "agent_id": "FORMIC-5624e8266821d42b",
       "hon184_slot": 23,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22445,7 +22445,7 @@
       "agent_id": "FORMIC-a3301e3665177d7f",
       "hon184_slot": 79,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22456,7 +22456,7 @@
       "agent_id": "FORMIC-8b4f4abb7b01035c",
       "hon184_slot": 44,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22467,7 +22467,7 @@
       "agent_id": "FORMIC-dad0cec9b1b207c1",
       "hon184_slot": 114,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22478,7 +22478,7 @@
       "agent_id": "FORMIC-11292a2cab58506a",
       "hon184_slot": 125,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22489,7 +22489,7 @@
       "agent_id": "FORMIC-238e49fd86f3ee5d",
       "hon184_slot": 166,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22500,7 +22500,7 @@
       "agent_id": "FORMIC-a6f1411ba4f236d5",
       "hon184_slot": 20,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22511,7 +22511,7 @@
       "agent_id": "FORMIC-31b409ed05d6d3a0",
       "hon184_slot": 126,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22522,7 +22522,7 @@
       "agent_id": "FORMIC-cfd8df8053011e7c",
       "hon184_slot": 97,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22533,7 +22533,7 @@
       "agent_id": "FORMIC-7477d4e25f2cef9e",
       "hon184_slot": 75,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22544,7 +22544,7 @@
       "agent_id": "FORMIC-506369b4526e2438",
       "hon184_slot": 5,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22555,7 +22555,7 @@
       "agent_id": "FORMIC-6f2bde1ab518e80d",
       "hon184_slot": 75,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22566,7 +22566,7 @@
       "agent_id": "FORMIC-b15fdb783e5f9024",
       "hon184_slot": 41,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22577,7 +22577,7 @@
       "agent_id": "FORMIC-f599d8bb4afad04f",
       "hon184_slot": 180,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22588,7 +22588,7 @@
       "agent_id": "FORMIC-a2474157491a06f2",
       "hon184_slot": 144,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22599,7 +22599,7 @@
       "agent_id": "FORMIC-e594fc2677a4f3e0",
       "hon184_slot": 7,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22610,7 +22610,7 @@
       "agent_id": "FORMIC-e1b5024c9fe27107",
       "hon184_slot": 13,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22621,7 +22621,7 @@
       "agent_id": "FORMIC-c27a7a031b8ef28c",
       "hon184_slot": 36,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22632,7 +22632,7 @@
       "agent_id": "FORMIC-07a789a2a8cc8a40",
       "hon184_slot": 35,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22643,7 +22643,7 @@
       "agent_id": "FORMIC-e8b03d2159a64faa",
       "hon184_slot": 130,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22654,7 +22654,7 @@
       "agent_id": "FORMIC-243c6273a90ee9c5",
       "hon184_slot": 36,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22665,7 +22665,7 @@
       "agent_id": "FORMIC-82e80ab14bcb8a2f",
       "hon184_slot": 10,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22676,7 +22676,7 @@
       "agent_id": "FORMIC-56ae1d2d143a78fe",
       "hon184_slot": 134,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22687,7 +22687,7 @@
       "agent_id": "FORMIC-8f0304803d3a72f5",
       "hon184_slot": 73,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22698,7 +22698,7 @@
       "agent_id": "FORMIC-9ae15cbb4ea594f5",
       "hon184_slot": 92,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22709,7 +22709,7 @@
       "agent_id": "FORMIC-7388b3e4d44a98ad",
       "hon184_slot": 173,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22720,7 +22720,7 @@
       "agent_id": "FORMIC-fb9669d66173c94d",
       "hon184_slot": 55,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22731,7 +22731,7 @@
       "agent_id": "FORMIC-a15407482cf8f563",
       "hon184_slot": 137,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22742,7 +22742,7 @@
       "agent_id": "FORMIC-cf79f2001bdbdaa6",
       "hon184_slot": 137,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22753,7 +22753,7 @@
       "agent_id": "FORMIC-c7ccb7c8ae06ec02",
       "hon184_slot": 1,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22764,7 +22764,7 @@
       "agent_id": "FORMIC-6923aab2b723dec6",
       "hon184_slot": 67,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22775,7 +22775,7 @@
       "agent_id": "FORMIC-071abdab3ef02238",
       "hon184_slot": 12,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22786,7 +22786,7 @@
       "agent_id": "FORMIC-1858a5c4d853ef48",
       "hon184_slot": 85,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22797,7 +22797,7 @@
       "agent_id": "FORMIC-9e88d14d39194d13",
       "hon184_slot": 54,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22808,7 +22808,7 @@
       "agent_id": "FORMIC-1c0fd0ef04485223",
       "hon184_slot": 168,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22819,7 +22819,7 @@
       "agent_id": "FORMIC-c2d721ebd25ce25a",
       "hon184_slot": 148,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22830,7 +22830,7 @@
       "agent_id": "FORMIC-d7be9426879b9aa1",
       "hon184_slot": 63,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22841,7 +22841,7 @@
       "agent_id": "FORMIC-9b5a8b96e4be1cd9",
       "hon184_slot": 135,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22852,7 +22852,7 @@
       "agent_id": "FORMIC-c45f9fb4fc281511",
       "hon184_slot": 181,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22863,7 +22863,7 @@
       "agent_id": "FORMIC-db050c8bf395edc4",
       "hon184_slot": 108,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22874,7 +22874,7 @@
       "agent_id": "FORMIC-83628f691cb965b4",
       "hon184_slot": 170,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22885,7 +22885,7 @@
       "agent_id": "FORMIC-651b601fc141c454",
       "hon184_slot": 24,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22896,7 +22896,7 @@
       "agent_id": "FORMIC-41414d9d41e371d0",
       "hon184_slot": 38,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22907,7 +22907,7 @@
       "agent_id": "FORMIC-7f67d5a05547addf",
       "hon184_slot": 73,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22918,7 +22918,7 @@
       "agent_id": "FORMIC-2da4a55dc743f499",
       "hon184_slot": 14,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22929,7 +22929,7 @@
       "agent_id": "FORMIC-c247af57f997deb9",
       "hon184_slot": 96,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22940,7 +22940,7 @@
       "agent_id": "FORMIC-4435b922d3d18aa5",
       "hon184_slot": 51,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22951,7 +22951,7 @@
       "agent_id": "FORMIC-6cc5852d067ae039",
       "hon184_slot": 166,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22962,7 +22962,7 @@
       "agent_id": "FORMIC-f4ffbe57f9c65d46",
       "hon184_slot": 88,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22973,7 +22973,7 @@
       "agent_id": "FORMIC-ca4edcc527589a46",
       "hon184_slot": 22,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22984,7 +22984,7 @@
       "agent_id": "FORMIC-5437065b49faf85d",
       "hon184_slot": 44,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -22995,7 +22995,7 @@
       "agent_id": "FORMIC-f36f96ec1e779c78",
       "hon184_slot": 13,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23006,7 +23006,7 @@
       "agent_id": "FORMIC-1b418c76d390a0d7",
       "hon184_slot": 151,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23017,7 +23017,7 @@
       "agent_id": "FORMIC-c9691383ed3d3d2a",
       "hon184_slot": 52,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23028,7 +23028,7 @@
       "agent_id": "FORMIC-84abd893920ff7c7",
       "hon184_slot": 172,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23039,7 +23039,7 @@
       "agent_id": "FORMIC-ccddf41bbacadd5f",
       "hon184_slot": 92,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23050,7 +23050,7 @@
       "agent_id": "FORMIC-7d466af59c6be9b5",
       "hon184_slot": 38,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23061,7 +23061,7 @@
       "agent_id": "FORMIC-0fb2f62f4c771f8e",
       "hon184_slot": 56,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23072,7 +23072,7 @@
       "agent_id": "FORMIC-0d3f55b76c5eec98",
       "hon184_slot": 184,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23083,7 +23083,7 @@
       "agent_id": "FORMIC-ba7f461ed54c8804",
       "hon184_slot": 127,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23094,7 +23094,7 @@
       "agent_id": "FORMIC-038decaaa4d4b2f2",
       "hon184_slot": 67,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23105,7 +23105,7 @@
       "agent_id": "FORMIC-fbe71c442568bb2b",
       "hon184_slot": 85,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23116,7 +23116,7 @@
       "agent_id": "FORMIC-7da912fc02e30ed1",
       "hon184_slot": 5,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23127,7 +23127,7 @@
       "agent_id": "FORMIC-60b3bb33b1320183",
       "hon184_slot": 124,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23138,7 +23138,7 @@
       "agent_id": "FORMIC-577ab2c4ac324a46",
       "hon184_slot": 61,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23149,7 +23149,7 @@
       "agent_id": "FORMIC-65c8c132d969b96a",
       "hon184_slot": 51,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23160,7 +23160,7 @@
       "agent_id": "FORMIC-0fa4d16646af800d",
       "hon184_slot": 127,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23171,7 +23171,7 @@
       "agent_id": "FORMIC-fdb407ce16ec63e4",
       "hon184_slot": 31,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23182,7 +23182,7 @@
       "agent_id": "FORMIC-45c2e0846666aaa1",
       "hon184_slot": 21,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23193,7 +23193,7 @@
       "agent_id": "FORMIC-e98e5e3f2ec82fad",
       "hon184_slot": 72,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23204,7 +23204,7 @@
       "agent_id": "FORMIC-1b59f57bcf033983",
       "hon184_slot": 20,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23215,7 +23215,7 @@
       "agent_id": "FORMIC-d72a8f58182435ee",
       "hon184_slot": 169,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23226,7 +23226,7 @@
       "agent_id": "FORMIC-c6bb4afa774f890b",
       "hon184_slot": 27,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23237,7 +23237,7 @@
       "agent_id": "FORMIC-32891460e8e82b3a",
       "hon184_slot": 49,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23248,7 +23248,7 @@
       "agent_id": "FORMIC-a2bf3e13f847153e",
       "hon184_slot": 20,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23259,7 +23259,7 @@
       "agent_id": "FORMIC-2999480742107947",
       "hon184_slot": 40,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23270,7 +23270,7 @@
       "agent_id": "FORMIC-e15009e5534a50fd",
       "hon184_slot": 14,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23281,7 +23281,7 @@
       "agent_id": "FORMIC-fbb6c5f96e5356c8",
       "hon184_slot": 10,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23292,7 +23292,7 @@
       "agent_id": "FORMIC-d790249ffc4345a3",
       "hon184_slot": 32,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23303,7 +23303,7 @@
       "agent_id": "FORMIC-fe5d5d69660bb84a",
       "hon184_slot": 122,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23314,7 +23314,7 @@
       "agent_id": "FORMIC-26cdec3f6468930d",
       "hon184_slot": 32,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23325,7 +23325,7 @@
       "agent_id": "FORMIC-3c126a74af2d5348",
       "hon184_slot": 101,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23336,7 +23336,7 @@
       "agent_id": "FORMIC-70912ebda6063a1c",
       "hon184_slot": 126,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23347,7 +23347,7 @@
       "agent_id": "FORMIC-55088a7864101901",
       "hon184_slot": 73,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23358,7 +23358,7 @@
       "agent_id": "FORMIC-40b3488077760a34",
       "hon184_slot": 73,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23369,7 +23369,7 @@
       "agent_id": "FORMIC-504e93c344fb97b9",
       "hon184_slot": 164,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23380,7 +23380,7 @@
       "agent_id": "FORMIC-d86be8c2b7b36afe",
       "hon184_slot": 27,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23391,7 +23391,7 @@
       "agent_id": "FORMIC-fb4c24955dc1c5c3",
       "hon184_slot": 14,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23402,7 +23402,7 @@
       "agent_id": "FORMIC-2f390c32062e85c6",
       "hon184_slot": 75,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23413,7 +23413,7 @@
       "agent_id": "FORMIC-43de771247c589c8",
       "hon184_slot": 43,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23424,7 +23424,7 @@
       "agent_id": "FORMIC-c0a2eb3c907eef83",
       "hon184_slot": 117,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23435,7 +23435,7 @@
       "agent_id": "FORMIC-1838b3a9bd6ca194",
       "hon184_slot": 42,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23446,7 +23446,7 @@
       "agent_id": "FORMIC-47ae86648e51c92d",
       "hon184_slot": 53,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23457,7 +23457,7 @@
       "agent_id": "FORMIC-959a2900c3469754",
       "hon184_slot": 105,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23468,7 +23468,7 @@
       "agent_id": "FORMIC-ed079b94739806c0",
       "hon184_slot": 61,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23479,7 +23479,7 @@
       "agent_id": "FORMIC-f712fd58b9fdea24",
       "hon184_slot": 89,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23490,7 +23490,7 @@
       "agent_id": "FORMIC-4618a8b6916008f2",
       "hon184_slot": 79,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23501,7 +23501,7 @@
       "agent_id": "FORMIC-bd3332ef007a7009",
       "hon184_slot": 64,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23512,7 +23512,7 @@
       "agent_id": "FORMIC-b61b2151fc7fb47b",
       "hon184_slot": 2,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23523,7 +23523,7 @@
       "agent_id": "FORMIC-1c7034de55baaed9",
       "hon184_slot": 119,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23534,7 +23534,7 @@
       "agent_id": "FORMIC-b7955c0cebf70a9b",
       "hon184_slot": 85,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23545,7 +23545,7 @@
       "agent_id": "FORMIC-18372256e83ca874",
       "hon184_slot": 159,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23556,7 +23556,7 @@
       "agent_id": "FORMIC-f0376a337f73b175",
       "hon184_slot": 100,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23567,7 +23567,7 @@
       "agent_id": "FORMIC-0e7eb00ea3fbe6f9",
       "hon184_slot": 31,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23578,7 +23578,7 @@
       "agent_id": "FORMIC-40e7e642461b6ee7",
       "hon184_slot": 171,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23589,7 +23589,7 @@
       "agent_id": "FORMIC-1074913e0081b7e9",
       "hon184_slot": 111,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23600,7 +23600,7 @@
       "agent_id": "FORMIC-d061359ad11b6ed7",
       "hon184_slot": 179,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23611,7 +23611,7 @@
       "agent_id": "FORMIC-a92e157fbc295642",
       "hon184_slot": 16,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23622,7 +23622,7 @@
       "agent_id": "FORMIC-62f654bdb76f6db5",
       "hon184_slot": 150,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23633,7 +23633,7 @@
       "agent_id": "FORMIC-413aefea1b54ecc7",
       "hon184_slot": 147,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23644,7 +23644,7 @@
       "agent_id": "FORMIC-67b4a75e4f991abe",
       "hon184_slot": 167,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23655,7 +23655,7 @@
       "agent_id": "FORMIC-885db988c38cde35",
       "hon184_slot": 49,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23666,7 +23666,7 @@
       "agent_id": "FORMIC-d88e4e98683e0f64",
       "hon184_slot": 137,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23677,7 +23677,7 @@
       "agent_id": "FORMIC-230ca0cebc02c231",
       "hon184_slot": 15,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23688,7 +23688,7 @@
       "agent_id": "FORMIC-bb888cc97b8468ad",
       "hon184_slot": 18,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23699,7 +23699,7 @@
       "agent_id": "FORMIC-f12c7e48f18751e4",
       "hon184_slot": 17,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23710,7 +23710,7 @@
       "agent_id": "FORMIC-8a31f471a1b548b4",
       "hon184_slot": 114,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23721,7 +23721,7 @@
       "agent_id": "FORMIC-e381ffc1ac894d85",
       "hon184_slot": 130,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23732,7 +23732,7 @@
       "agent_id": "FORMIC-32134fc367535100",
       "hon184_slot": 68,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23743,7 +23743,7 @@
       "agent_id": "FORMIC-1ca42549d7784bd7",
       "hon184_slot": 2,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23754,7 +23754,7 @@
       "agent_id": "FORMIC-259004a26b463844",
       "hon184_slot": 147,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23765,7 +23765,7 @@
       "agent_id": "FORMIC-a9897cf0e5168ffb",
       "hon184_slot": 153,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23776,7 +23776,7 @@
       "agent_id": "FORMIC-5dd1b98d78adb88c",
       "hon184_slot": 6,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -23787,7 +23787,7 @@
       "agent_id": "FORMIC-252745b18fd2ed9e",
       "hon184_slot": 10,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     }
