@@ -1,12 +1,12 @@
 {
   "schema": "HON184_B89_V1",
   "mission": "HEGEMON M001 / Internet Time Dilation",
-  "generated_at": "2026-12-02T07:02:09.686Z",
+  "generated_at": "2026-12-03T11:44:37.701Z",
   "status": "DERIVED_GITHUB_PUBLIC_METADATA",
   "slot_count": 184,
   "pin_count": 2162,
   "collision_slots": 184,
-  "unknown_count": 1,
+  "unknown_count": 0,
   "source": "BTF2 PUBLIC CATALOG",
   "pins": [
     {
@@ -13656,7 +13656,7 @@
       "agent_id": "FORMIC-3e5b67e57d14c111",
       "hon184_slot": 134,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
