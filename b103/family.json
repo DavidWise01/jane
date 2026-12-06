@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B103_V1",
-  "generated_at": "2026-12-06T07:40:41.911Z",
+  "generated_at": "2026-12-06T20:36:44.631Z",
   "domain_owner": "USER_DECLARED",
   "persistence_policy": "ALWAYS_ON",
   "bridge": {
@@ -8,7 +8,7 @@
     "state": "HTTP_ERROR",
     "http_status": 404,
     "page_title": null,
-    "checked_at": "2026-12-06T07:40:41.911Z"
+    "checked_at": "2026-12-06T20:36:44.631Z"
   },
   "children": [
     {
@@ -7730,6 +7730,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/successor-head"
+    },
+    {
+      "repo": "DavidWise01/sun-of-anton",
+      "formic": "FORMIC-d7cda0bc604b4d9d",
+      "channel": "btf2:davidwise01/sun-of-anton",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-06T20:18:10.035Z",
+      "home": "https://github.com/DavidWise01/sun-of-anton"
     },
     {
       "repo": "DavidWise01/super-id",
