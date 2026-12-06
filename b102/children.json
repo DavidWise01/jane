@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-06T11:40:48.262Z",
+  "updated_at": "2026-12-06T20:18:10.035Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -6756,6 +6756,13 @@
       "channel": "btf2:davidwise01/successor-head",
       "observer": "FORMIC-9e6ae8765c9d5588",
       "url": "https://github.com/DavidWise01/successor-head",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/sun-of-anton",
+      "channel": "btf2:davidwise01/sun-of-anton",
+      "observer": "FORMIC-d7cda0bc604b4d9d",
+      "url": "https://github.com/DavidWise01/sun-of-anton",
       "presence": "RESERVED"
     },
     {
@@ -15138,8 +15145,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2162,
-  "new_children_this_run": 0,
-  "discovery_events": 2162,
+  "first_seen_total": 2163,
+  "new_children_this_run": 1,
+  "discovery_events": 2163,
   "note": "A child identity is not a continuously executing AI process."
 }
