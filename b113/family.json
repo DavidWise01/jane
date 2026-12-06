@@ -1,9 +1,9 @@
 {
   "schema": "JANE_B113_GRANDMOTHER_CONTINUITY_V1",
-  "generated_at": "2026-12-06T08:19:03.583Z",
+  "generated_at": "2026-12-06T20:58:34.547Z",
   "source": "B112 stable hex + B102 append-only discovery events",
   "scope": "PUBLIC_REPOS_ONLY",
-  "member_count": 2162,
+  "member_count": 2163,
   "cohorts": {
     "ARRIVAL_2026-11-12": 1,
     "ARRIVAL_2026-11-03": 2147,
@@ -16,9 +16,10 @@
     "ARRIVAL_2026-11-15": 2,
     "ARRIVAL_2026-11-20": 1,
     "ARRIVAL_2026-11-06": 2,
-    "ARRIVAL_2026-11-29": 1
+    "ARRIVAL_2026-11-29": 1,
+    "ARRIVAL_2026-12-06": 1
   },
-  "unknown_lineage_count": 2162,
+  "unknown_lineage_count": 2163,
   "members": [
     {
       "repo": "DavidWise01/-we-",
@@ -17384,6 +17385,24 @@
       },
       "first_seen": "2026-11-03T02:51:53.797Z",
       "generation": "ARRIVAL_2026-11-03",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/sun-of-anton",
+      "formic": "FORMIC-d7cda0bc604b4d9d",
+      "channel": "btf2:davidwise01/sun-of-anton",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -1,
+        "sector": 1
+      },
+      "first_seen": "2026-12-06T20:18:10.035Z",
+      "generation": "ARRIVAL_2026-12-06",
       "lineage": {
         "parent_repo": null,
         "parentage": "UNKNOWN"
