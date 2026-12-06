@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-12-06T08:10:09.729Z",
+  "generated_at": "2026-12-06T20:55:35.928Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -11583,6 +11583,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/successor-head",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/sun-of-anton",
+      "formic": "FORMIC-d7cda0bc604b4d9d",
+      "channel": "btf2:davidwise01/sun-of-anton",
+      "first_seen": "2026-12-06T20:18:10.035Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/sun-of-anton",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
