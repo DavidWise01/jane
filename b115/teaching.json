@@ -1,11 +1,11 @@
 {
   "schema": "JANE_B115_TEACHING_MEMORY_V1",
-  "generated_at": "2026-12-06T20:51:20.987Z",
+  "generated_at": "2026-12-07T08:50:30.308Z",
   "source": "b114/lessons.json",
   "evidence_scope": "PUBLIC_GITHUB_METADATA_ONLY",
   "family_registry_available": true,
   "lesson_count": 4,
-  "suggestion_count": 332,
+  "suggestion_count": 333,
   "cards": [
     {
       "lesson_id": "LESSON-bf87c4771eb829a64df8",
@@ -3171,6 +3171,14 @@
       "channel": "btf2:davidwise01/stoicheion-qif",
       "generation": "ARRIVAL_2026-11-03",
       "lesson_id": "LESSON-5264dcee5e673290b86c",
+      "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
+      "mode": "AVAILABLE_NOT_SENT"
+    },
+    {
+      "repo": "DavidWise01/sun-of-anton",
+      "channel": "btf2:davidwise01/sun-of-anton",
+      "generation": "ARRIVAL_2026-12-06",
+      "lesson_id": "LESSON-48c6761629762bac10fc",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
