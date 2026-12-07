@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B114_EVIDENCE_LEARNING_V1",
-  "generated_at": "2026-12-06T20:51:20.927Z",
+  "generated_at": "2026-12-07T08:00:15.315Z",
   "scope": "PUBLIC_GITHUB_METADATA_ONLY",
   "source_verified": "SHA256_B87_RUNS",
   "source_runs": [
@@ -20621,7 +20621,7 @@
           "sha256": "ff61bf33e2237c9a9215d5bbfc5b4cedb680e91b4801e9a44cfb509773909e38"
         }
       ],
-      "arrival_cohort": "UNKNOWN"
+      "arrival_cohort": "ARRIVAL_2026-12-06"
     },
     {
       "id": "a2009b1e493ea66241813597",
