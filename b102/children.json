@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-08T19:09:03.697Z",
+  "updated_at": "2026-12-09T03:34:13.083Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -4068,6 +4068,13 @@
       "channel": "btf2:davidwise01/leaves-without-a-seed",
       "observer": "FORMIC-4a23ee63933f97dd",
       "url": "https://github.com/DavidWise01/leaves-without-a-seed",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/ledger",
+      "channel": "btf2:davidwise01/ledger",
+      "observer": "FORMIC-ebe3e55444886fc6",
+      "url": "https://github.com/DavidWise01/ledger",
       "presence": "RESERVED"
     },
     {
@@ -15145,8 +15152,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2163,
-  "new_children_this_run": 0,
-  "discovery_events": 2163,
+  "first_seen_total": 2164,
+  "new_children_this_run": 1,
+  "discovery_events": 2164,
   "note": "A child identity is not a continuously executing AI process."
 }
