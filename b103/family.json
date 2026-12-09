@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B103_V1",
-  "generated_at": "2026-12-08T18:36:55.484Z",
+  "generated_at": "2026-12-09T11:32:44.772Z",
   "domain_owner": "USER_DECLARED",
   "persistence_policy": "ALWAYS_ON",
   "bridge": {
@@ -8,7 +8,7 @@
     "state": "HTTP_ERROR",
     "http_status": 404,
     "page_title": null,
-    "checked_at": "2026-12-08T18:36:55.484Z"
+    "checked_at": "2026-12-09T11:32:44.772Z"
   },
   "children": [
     {
@@ -4658,6 +4658,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/leaves-without-a-seed"
+    },
+    {
+      "repo": "DavidWise01/ledger",
+      "formic": "FORMIC-ebe3e55444886fc6",
+      "channel": "btf2:davidwise01/ledger",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-09T03:34:13.083Z",
+      "home": "https://github.com/DavidWise01/ledger"
     },
     {
       "repo": "DavidWise01/legacy-of-the-wizard",
