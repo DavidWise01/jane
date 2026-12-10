@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B103_V1",
-  "generated_at": "2026-12-09T11:32:44.772Z",
+  "generated_at": "2026-12-10T03:11:53.981Z",
   "domain_owner": "USER_DECLARED",
   "persistence_policy": "ALWAYS_ON",
   "bridge": {
@@ -8,7 +8,7 @@
     "state": "HTTP_ERROR",
     "http_status": 404,
     "page_title": null,
-    "checked_at": "2026-12-09T11:32:44.772Z"
+    "checked_at": "2026-12-10T03:11:53.981Z"
   },
   "children": [
     {
