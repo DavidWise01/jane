@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B114_EVIDENCE_LEARNING_V1",
-  "generated_at": "2026-12-09T11:54:12.958Z",
+  "generated_at": "2026-12-10T02:57:31.976Z",
   "scope": "PUBLIC_GITHUB_METADATA_ONLY",
   "source_verified": "SHA256_B87_RUNS",
   "source_runs": [
@@ -369,14 +369,20 @@
       "at": "2026-12-08T20:24:47.440Z",
       "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
       "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+    },
+    {
+      "run_id": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "at": "2026-12-09T22:48:48.154Z",
+      "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+      "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
     }
   ],
-  "observed_repositories": 2163,
-  "transition_count": 901,
+  "observed_repositories": 2164,
+  "transition_count": 917,
   "patterns": [
     {
       "field": "pushed_at",
-      "observed_transitions": 657,
+      "observed_transitions": 672,
       "distinct_repositories": 172,
       "evidence_ids": [
         "e8a463bb2eb631a2ae6515e1",
@@ -418,12 +424,13 @@
     },
     {
       "field": "open_issues_count",
-      "observed_transitions": 3,
-      "distinct_repositories": 2,
+      "observed_transitions": 4,
+      "distinct_repositories": 3,
       "evidence_ids": [
         "82e6240300138328cee6f21b",
         "d50cbf45ff007bccd26ab0c8",
-        "d57bb57e18a902f9ba43e3ab"
+        "d57bb57e18a902f9ba43e3ab",
+        "5e3af8b3a9279b36bec21ff2"
       ],
       "classification": "CROSS_CHILD_OBSERVATION",
       "hypothesis": "Public GitHub metadata field open_issues_count changed between verified observation snapshots; reason unknown."
@@ -22060,6 +22067,390 @@
           "run": "48153148421-1-2026-12-08T20-24-47-424Z",
           "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
           "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "1f28a89fce8c9fb50ce5a48c",
+      "repo": "DavidWise01/convergence",
+      "field": "pushed_at",
+      "previous": "2026-12-08T18:26:34Z",
+      "current": "2026-12-09T11:23:55Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-13"
+    },
+    {
+      "id": "a030c693bb881a715bc7bbcf",
+      "repo": "DavidWise01/DavidWise01.github.io",
+      "field": "pushed_at",
+      "previous": "2026-12-08T08:14:51Z",
+      "current": "2026-12-09T21:06:44Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "afbe3e3aecb2d09b772b031f",
+      "repo": "DavidWise01/homer",
+      "field": "pushed_at",
+      "previous": "2026-12-08T17:26:19Z",
+      "current": "2026-12-09T19:39:40Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "bf220000ef85cfdebe60b932",
+      "repo": "DavidWise01/I13-H1.1",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:07:59Z",
+      "current": "2026-12-09T22:42:32Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "2f2201ced743c7fdcb912035",
+      "repo": "DavidWise01/jane",
+      "field": "pushed_at",
+      "previous": "2026-12-08T19:50:52Z",
+      "current": "2026-12-09T20:48:20Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "753161ab5249203fbf0c26c5",
+      "repo": "DavidWise01/jane-emu",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:08:50Z",
+      "current": "2026-12-09T22:46:56Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-15"
+    },
+    {
+      "id": "5e3af8b3a9279b36bec21ff2",
+      "repo": "DavidWise01/jane-emu",
+      "field": "open_issues_count",
+      "previous": 0,
+      "current": 1,
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-15"
+    },
+    {
+      "id": "d4376223f5349edd99f177cf",
+      "repo": "DavidWise01/mayhem",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:11:35Z",
+      "current": "2026-12-09T18:57:41Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "31f7f60619681d5452e794f7",
+      "repo": "DavidWise01/nom",
+      "field": "pushed_at",
+      "previous": "2026-12-08T17:19:54Z",
+      "current": "2026-12-09T19:31:47Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "01ce82f73fda5d5454c28a31",
+      "repo": "DavidWise01/oasis",
+      "field": "pushed_at",
+      "previous": "2026-12-08T01:26:52Z",
+      "current": "2026-12-09T18:57:13Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "d0ea01dee69a7cc15f07b088",
+      "repo": "DavidWise01/photonic",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:08:42Z",
+      "current": "2026-12-09T22:29:37Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "e1241420509925c2a7af5539",
+      "repo": "DavidWise01/prions",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:09:07Z",
+      "current": "2026-12-09T22:43:29Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "205ff10a4187f26865582f58",
+      "repo": "DavidWise01/quanta",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:06:40Z",
+      "current": "2026-12-09T22:26:13Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-06"
+    },
+    {
+      "id": "d71f956a09244bf3655bf954",
+      "repo": "DavidWise01/sun-of-anton",
+      "field": "pushed_at",
+      "previous": "2026-12-08T19:58:42Z",
+      "current": "2026-12-09T22:31:57Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-12-06"
+    },
+    {
+      "id": "9da027e685e50270397ff555",
+      "repo": "DavidWise01/super-sapphon",
+      "field": "pushed_at",
+      "previous": "2026-12-08T20:08:15Z",
+      "current": "2026-12-09T22:25:56Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
+        }
+      ],
+      "arrival_cohort": "ARRIVAL_2026-11-03"
+    },
+    {
+      "id": "823b044341bc251b3d6a2081",
+      "repo": "DavidWise01/the-convergence-audit",
+      "field": "pushed_at",
+      "previous": "2026-12-04T13:28:50Z",
+      "current": "2026-12-09T11:44:14Z",
+      "previous_run": "48153148421-1-2026-12-08T20-24-47-424Z",
+      "current_run": "48423889139-1-2026-12-09T22-48-48-139Z",
+      "observed_at": "2026-12-09T22:48:48.154Z",
+      "confidence": "METADATA_TRANSITION_ONLY",
+      "evidence": [
+        {
+          "run": "48153148421-1-2026-12-08T20-24-47-424Z",
+          "file": "btf2/memory/runs/48153148421-1-2026-12-08T20-24-47-424Z.jsonl",
+          "sha256": "a91d04c4a71698d827a2fcb685b45d1a2ce247b0f656d651887082196647e463"
+        },
+        {
+          "run": "48423889139-1-2026-12-09T22-48-48-139Z",
+          "file": "btf2/memory/runs/48423889139-1-2026-12-09T22-48-48-139Z.jsonl",
+          "sha256": "04117c289ae21292d726b1287a5522a67603fd7a7c896921a9b62ce1551eed66"
         }
       ],
       "arrival_cohort": "ARRIVAL_2026-11-03"
