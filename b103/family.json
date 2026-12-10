@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B103_V1",
-  "generated_at": "2026-12-10T03:11:53.981Z",
+  "generated_at": "2026-12-10T22:55:04.994Z",
   "domain_owner": "USER_DECLARED",
   "persistence_policy": "ALWAYS_ON",
   "bridge": {
@@ -8,7 +8,7 @@
     "state": "HTTP_ERROR",
     "http_status": 404,
     "page_title": null,
-    "checked_at": "2026-12-10T03:11:53.981Z"
+    "checked_at": "2026-12-10T22:55:04.994Z"
   },
   "children": [
     {
@@ -6490,6 +6490,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/probabilistic-core"
+    },
+    {
+      "repo": "DavidWise01/Project-Concordance",
+      "formic": "FORMIC-61c6c601e69cd60c",
+      "channel": "btf2:davidwise01/project-concordance",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-10T22:55:04.920Z",
+      "home": "https://github.com/DavidWise01/Project-Concordance"
     },
     {
       "repo": "DavidWise01/promare",
