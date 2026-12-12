@@ -2163,3 +2163,8 @@
 {"event":"CELL_ASSIGNED","repo":"DavidWise01/sun-of-anton","q":27,"r":-1,"formic":"FORMIC-d7cda0bc604b4d9d","at":"2026-12-06T20:47:04.511Z"}
 {"event":"CELL_ASSIGNED","repo":"DavidWise01/ledger","q":27,"r":-2,"formic":"FORMIC-ebe3e55444886fc6","at":"2026-12-09T11:49:23.859Z"}
 {"event":"CELL_ASSIGNED","repo":"DavidWise01/Project-Concordance","q":27,"r":-3,"formic":"FORMIC-61c6c601e69cd60c","at":"2026-12-10T23:17:23.990Z"}
+{"event":"CELL_ASSIGNED","repo":"DavidWise01/claude-code","q":27,"r":-4,"formic":"FORMIC-6b61765ebab895c5","at":"2026-12-12T09:50:42.331Z"}
+{"event":"CELL_ASSIGNED","repo":"DavidWise01/claude-cookbooks","q":27,"r":-5,"formic":"FORMIC-acd40ebe24ab9bee","at":"2026-12-12T09:50:42.331Z"}
+{"event":"CELL_ASSIGNED","repo":"DavidWise01/claude-quickstarts","q":27,"r":-6,"formic":"FORMIC-4c2233182e5cff74","at":"2026-12-12T09:50:42.331Z"}
+{"event":"CELL_ASSIGNED","repo":"DavidWise01/courses","q":27,"r":-7,"formic":"FORMIC-8f29bd1be33dde57","at":"2026-12-12T09:50:42.331Z"}
+{"event":"CELL_ASSIGNED","repo":"DavidWise01/skills","q":27,"r":-8,"formic":"FORMIC-7c89ee8c1eb73667","at":"2026-12-12T09:50:42.331Z"}
