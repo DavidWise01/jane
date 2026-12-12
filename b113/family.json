@@ -1,15 +1,16 @@
 {
   "schema": "JANE_B113_GRANDMOTHER_CONTINUITY_V1",
-  "generated_at": "2026-12-11T15:53:38.997Z",
+  "generated_at": "2026-12-12T09:57:23.475Z",
   "source": "B112 stable hex + B102 append-only discovery events",
   "scope": "PUBLIC_REPOS_ONLY",
-  "member_count": 2165,
+  "member_count": 2170,
   "cohorts": {
     "ARRIVAL_2026-11-12": 1,
     "ARRIVAL_2026-11-03": 2147,
     "ARRIVAL_2026-11-09": 2,
     "ARRIVAL_2026-11-14": 2,
     "ARRIVAL_2026-11-11": 1,
+    "ARRIVAL_2026-12-12": 5,
     "ARRIVAL_2026-11-13": 1,
     "ARRIVAL_2026-11-23": 1,
     "ARRIVAL_2026-11-30": 1,
@@ -21,7 +22,7 @@
     "ARRIVAL_2026-11-29": 1,
     "ARRIVAL_2026-12-06": 1
   },
-  "unknown_lineage_count": 2165,
+  "unknown_lineage_count": 2170,
   "members": [
     {
       "repo": "DavidWise01/-we-",
@@ -3408,6 +3409,42 @@
       "status": "OBSERVED_LOGICAL_IDENTITY"
     },
     {
+      "repo": "DavidWise01/claude-code",
+      "formic": "FORMIC-6b61765ebab895c5",
+      "channel": "btf2:davidwise01/claude-code",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -4,
+        "sector": 1
+      },
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "generation": "ARRIVAL_2026-12-12",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/claude-cookbooks",
+      "formic": "FORMIC-acd40ebe24ab9bee",
+      "channel": "btf2:davidwise01/claude-cookbooks",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -5,
+        "sector": 2
+      },
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "generation": "ARRIVAL_2026-12-12",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
       "repo": "DavidWise01/claude-design-akasha",
       "formic": "FORMIC-be4121fc83c780aa",
       "channel": "btf2:davidwise01/claude-design-akasha",
@@ -3437,6 +3474,24 @@
       },
       "first_seen": "2026-11-03T02:51:53.797Z",
       "generation": "ARRIVAL_2026-11-03",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/claude-quickstarts",
+      "formic": "FORMIC-4c2233182e5cff74",
+      "channel": "btf2:davidwise01/claude-quickstarts",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -6,
+        "sector": 0
+      },
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "generation": "ARRIVAL_2026-12-12",
       "lineage": {
         "parent_repo": null,
         "parentage": "UNKNOWN"
@@ -3995,6 +4050,24 @@
       },
       "first_seen": "2026-11-03T02:51:53.797Z",
       "generation": "ARRIVAL_2026-11-03",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/courses",
+      "formic": "FORMIC-8f29bd1be33dde57",
+      "channel": "btf2:davidwise01/courses",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -7,
+        "sector": 1
+      },
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "generation": "ARRIVAL_2026-12-12",
       "lineage": {
         "parent_repo": null,
         "parentage": "UNKNOWN"
@@ -16541,6 +16614,24 @@
       },
       "first_seen": "2026-11-03T02:51:53.797Z",
       "generation": "ARRIVAL_2026-11-03",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/skills",
+      "formic": "FORMIC-7c89ee8c1eb73667",
+      "channel": "btf2:davidwise01/skills",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -8,
+        "sector": 2
+      },
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "generation": "ARRIVAL_2026-12-12",
       "lineage": {
         "parent_repo": null,
         "parentage": "UNKNOWN"

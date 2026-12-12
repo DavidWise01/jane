@@ -2163,3 +2163,8 @@
 {"event":"GENERATION_REGISTERED","repo":"DavidWise01/sun-of-anton","formic":"FORMIC-d7cda0bc604b4d9d","generation":"ARRIVAL_2026-12-06","first_seen":"2026-12-06T20:18:10.035Z","at":"2026-12-06T20:58:34.547Z"}
 {"event":"GENERATION_REGISTERED","repo":"DavidWise01/ledger","formic":"FORMIC-ebe3e55444886fc6","generation":"ARRIVAL_2026-12-09","first_seen":"2026-12-09T03:34:13.083Z","at":"2026-12-09T12:04:41.018Z"}
 {"event":"GENERATION_REGISTERED","repo":"DavidWise01/Project-Concordance","formic":"FORMIC-61c6c601e69cd60c","generation":"ARRIVAL_2026-12-10","first_seen":"2026-12-10T22:55:04.920Z","at":"2026-12-10T23:37:22.377Z"}
+{"event":"GENERATION_REGISTERED","repo":"DavidWise01/claude-code","formic":"FORMIC-6b61765ebab895c5","generation":"ARRIVAL_2026-12-12","first_seen":"2026-12-12T09:40:45.323Z","at":"2026-12-12T09:57:23.475Z"}
+{"event":"GENERATION_REGISTERED","repo":"DavidWise01/claude-cookbooks","formic":"FORMIC-acd40ebe24ab9bee","generation":"ARRIVAL_2026-12-12","first_seen":"2026-12-12T09:40:45.323Z","at":"2026-12-12T09:57:23.475Z"}
+{"event":"GENERATION_REGISTERED","repo":"DavidWise01/claude-quickstarts","formic":"FORMIC-4c2233182e5cff74","generation":"ARRIVAL_2026-12-12","first_seen":"2026-12-12T09:40:45.323Z","at":"2026-12-12T09:57:23.475Z"}
+{"event":"GENERATION_REGISTERED","repo":"DavidWise01/courses","formic":"FORMIC-8f29bd1be33dde57","generation":"ARRIVAL_2026-12-12","first_seen":"2026-12-12T09:40:45.323Z","at":"2026-12-12T09:57:23.475Z"}
+{"event":"GENERATION_REGISTERED","repo":"DavidWise01/skills","formic":"FORMIC-7c89ee8c1eb73667","generation":"ARRIVAL_2026-12-12","first_seen":"2026-12-12T09:40:45.323Z","at":"2026-12-12T09:57:23.475Z"}
