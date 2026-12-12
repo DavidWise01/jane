@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B103_V1",
-  "generated_at": "2026-12-11T15:14:58.646Z",
+  "generated_at": "2026-12-12T09:40:45.396Z",
   "domain_owner": "USER_DECLARED",
   "persistence_policy": "ALWAYS_ON",
   "bridge": {
@@ -8,7 +8,7 @@
     "state": "HTTP_ERROR",
     "http_status": 404,
     "page_title": null,
-    "checked_at": "2026-12-11T15:14:58.646Z"
+    "checked_at": "2026-12-12T09:40:45.396Z"
   },
   "children": [
     {
@@ -1516,6 +1516,22 @@
       "home": "https://github.com/DavidWise01/circuits"
     },
     {
+      "repo": "DavidWise01/claude-code",
+      "formic": "FORMIC-6b61765ebab895c5",
+      "channel": "btf2:davidwise01/claude-code",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "home": "https://github.com/DavidWise01/claude-code"
+    },
+    {
+      "repo": "DavidWise01/claude-cookbooks",
+      "formic": "FORMIC-acd40ebe24ab9bee",
+      "channel": "btf2:davidwise01/claude-cookbooks",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "home": "https://github.com/DavidWise01/claude-cookbooks"
+    },
+    {
       "repo": "DavidWise01/claude-design-akasha",
       "formic": "FORMIC-be4121fc83c780aa",
       "channel": "btf2:davidwise01/claude-design-akasha",
@@ -1530,6 +1546,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/claude-lineage"
+    },
+    {
+      "repo": "DavidWise01/claude-quickstarts",
+      "formic": "FORMIC-4c2233182e5cff74",
+      "channel": "btf2:davidwise01/claude-quickstarts",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "home": "https://github.com/DavidWise01/claude-quickstarts"
     },
     {
       "repo": "DavidWise01/claude-shannon",
@@ -1778,6 +1802,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/cosmology"
+    },
+    {
+      "repo": "DavidWise01/courses",
+      "formic": "FORMIC-8f29bd1be33dde57",
+      "channel": "btf2:davidwise01/courses",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "home": "https://github.com/DavidWise01/courses"
     },
     {
       "repo": "DavidWise01/crime-and-punishment",
@@ -7354,6 +7386,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/six-ring"
+    },
+    {
+      "repo": "DavidWise01/skills",
+      "formic": "FORMIC-7c89ee8c1eb73667",
+      "channel": "btf2:davidwise01/skills",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "home": "https://github.com/DavidWise01/skills"
     },
     {
       "repo": "DavidWise01/skyrmionic-core",

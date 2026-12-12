@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-11T23:13:37.924Z",
+  "updated_at": "2026-12-12T09:40:45.323Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -1320,6 +1320,20 @@
       "presence": "RESERVED"
     },
     {
+      "repo": "DavidWise01/claude-code",
+      "channel": "btf2:davidwise01/claude-code",
+      "observer": "FORMIC-6b61765ebab895c5",
+      "url": "https://github.com/DavidWise01/claude-code",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/claude-cookbooks",
+      "channel": "btf2:davidwise01/claude-cookbooks",
+      "observer": "FORMIC-acd40ebe24ab9bee",
+      "url": "https://github.com/DavidWise01/claude-cookbooks",
+      "presence": "RESERVED"
+    },
+    {
       "repo": "DavidWise01/claude-design-akasha",
       "channel": "btf2:davidwise01/claude-design-akasha",
       "observer": "FORMIC-be4121fc83c780aa",
@@ -1331,6 +1345,13 @@
       "channel": "btf2:davidwise01/claude-lineage",
       "observer": "FORMIC-13fa930f82e241bb",
       "url": "https://github.com/DavidWise01/claude-lineage",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/claude-quickstarts",
+      "channel": "btf2:davidwise01/claude-quickstarts",
+      "observer": "FORMIC-4c2233182e5cff74",
+      "url": "https://github.com/DavidWise01/claude-quickstarts",
       "presence": "RESERVED"
     },
     {
@@ -1548,6 +1569,13 @@
       "channel": "btf2:davidwise01/cosmology",
       "observer": "FORMIC-2db440a19207278a",
       "url": "https://github.com/DavidWise01/cosmology",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/courses",
+      "channel": "btf2:davidwise01/courses",
+      "observer": "FORMIC-8f29bd1be33dde57",
+      "url": "https://github.com/DavidWise01/courses",
       "presence": "RESERVED"
     },
     {
@@ -6427,6 +6455,13 @@
       "channel": "btf2:davidwise01/six-ring",
       "observer": "FORMIC-7dabd07e8c6d614c",
       "url": "https://github.com/DavidWise01/six-ring",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/skills",
+      "channel": "btf2:davidwise01/skills",
+      "observer": "FORMIC-7c89ee8c1eb73667",
+      "url": "https://github.com/DavidWise01/skills",
       "presence": "RESERVED"
     },
     {
@@ -15159,8 +15194,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2165,
-  "new_children_this_run": 0,
-  "discovery_events": 2165,
+  "first_seen_total": 2170,
+  "new_children_this_run": 5,
+  "discovery_events": 2170,
   "note": "A child identity is not a continuously executing AI process."
 }
