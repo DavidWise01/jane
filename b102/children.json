@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-12T09:40:45.323Z",
+  "updated_at": "2026-12-12T09:55:07.625Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -15195,7 +15195,7 @@
     }
   ],
   "first_seen_total": 2170,
-  "new_children_this_run": 5,
+  "new_children_this_run": 0,
   "discovery_events": 2170,
   "note": "A child identity is not a continuously executing AI process."
 }

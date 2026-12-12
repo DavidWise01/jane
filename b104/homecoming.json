@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-12-11T15:46:22.081Z",
+  "generated_at": "2026-12-12T09:55:07.681Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -2265,6 +2265,30 @@
       "corpus_status": "UNVERIFIED"
     },
     {
+      "repo": "DavidWise01/claude-code",
+      "formic": "FORMIC-6b61765ebab895c5",
+      "channel": "btf2:davidwise01/claude-code",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/claude-code",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/claude-cookbooks",
+      "formic": "FORMIC-acd40ebe24ab9bee",
+      "channel": "btf2:davidwise01/claude-cookbooks",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/claude-cookbooks",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
       "repo": "DavidWise01/claude-design-akasha",
       "formic": "FORMIC-be4121fc83c780aa",
       "channel": "btf2:davidwise01/claude-design-akasha",
@@ -2283,6 +2307,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/claude-lineage",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/claude-quickstarts",
+      "formic": "FORMIC-4c2233182e5cff74",
+      "channel": "btf2:davidwise01/claude-quickstarts",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/claude-quickstarts",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
@@ -2655,6 +2691,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/cosmology",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/courses",
+      "formic": "FORMIC-8f29bd1be33dde57",
+      "channel": "btf2:davidwise01/courses",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/courses",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
@@ -11019,6 +11067,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/six-ring",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/skills",
+      "formic": "FORMIC-7c89ee8c1eb73667",
+      "channel": "btf2:davidwise01/skills",
+      "first_seen": "2026-12-12T09:40:45.323Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/skills",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
