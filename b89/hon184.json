@@ -1,12 +1,12 @@
 {
   "schema": "HON184_B89_V1",
   "mission": "HEGEMON M001 / Internet Time Dilation",
-  "generated_at": "2026-12-12T02:35:42.172Z",
+  "generated_at": "2026-12-13T01:18:09.189Z",
   "status": "DERIVED_GITHUB_PUBLIC_METADATA",
   "slot_count": 184,
   "pin_count": 2170,
   "collision_slots": 184,
-  "unknown_count": 5,
+  "unknown_count": 0,
   "source": "BTF2 PUBLIC CATALOG",
   "pins": [
     {
@@ -2084,7 +2084,7 @@
       "agent_id": "FORMIC-6b61765ebab895c5",
       "hon184_slot": 71,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": true
     },
@@ -2095,7 +2095,7 @@
       "agent_id": "FORMIC-acd40ebe24ab9bee",
       "hon184_slot": 23,
       "band": "H",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": true
     },
@@ -2128,7 +2128,7 @@
       "agent_id": "FORMIC-4c2233182e5cff74",
       "hon184_slot": 121,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": true
     },
@@ -2403,7 +2403,7 @@
       "agent_id": "FORMIC-91a365b1e6e74b2f",
       "hon184_slot": 90,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -2480,7 +2480,7 @@
       "agent_id": "FORMIC-8f29bd1be33dde57",
       "hon184_slot": 156,
       "band": "N",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": true
     },
@@ -8970,7 +8970,7 @@
       "agent_id": "FORMIC-61c6c601e69cd60c",
       "hon184_slot": 98,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -9135,7 +9135,7 @@
       "agent_id": "FORMIC-95c933c6a0a1c6a4",
       "hon184_slot": 135,
       "band": "N",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -10158,7 +10158,7 @@
       "agent_id": "FORMIC-7c89ee8c1eb73667",
       "hon184_slot": 77,
       "band": "O",
-      "observation_status": "UNKNOWN",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": true
     },
@@ -10708,7 +10708,7 @@
       "agent_id": "FORMIC-d7cda0bc604b4d9d",
       "hon184_slot": 85,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
