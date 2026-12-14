@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B115_TEACHING_MEMORY_V1",
-  "generated_at": "2026-12-13T22:08:25.129Z",
+  "generated_at": "2026-12-14T14:49:07.744Z",
   "source": "b114/lessons.json",
   "evidence_scope": "PUBLIC_GITHUB_METADATA_ONLY",
   "family_registry_available": true,
@@ -62,10 +62,10 @@
       "version": 1
     },
     {
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "field": "pushed_at",
       "level": "RECURRING_METADATA_OBSERVATION",
-      "observed_transitions": 720,
+      "observed_transitions": 737,
       "distinct_repositories": 177,
       "source_run_ids": [
         "41491449947-1-2026-11-02T17-29-44-603Z",
@@ -134,7 +134,9 @@
         "48908835161-1-2026-12-12T00-53-15-733Z",
         "48913176788-1-2026-12-12T01-31-22-987Z",
         "49039927637-1-2026-12-12T23-25-55-670Z",
-        "49043655455-1-2026-12-13T00-06-35-506Z"
+        "49043655455-1-2026-12-13T00-06-35-506Z",
+        "49177432049-1-2026-12-13T23-15-45-682Z",
+        "49180700382-1-2026-12-13T23-47-41-483Z"
       ],
       "evidence_ids": [
         "001aa6b33907dc6bf504e247",
@@ -207,6 +209,7 @@
         "1524696594ba52be55d1df0d",
         "15460af825344afc3e37d9f1",
         "15a1b3b894063c3d4b2fa02f",
+        "15bfc794009e30db80119692",
         "16c1e0978d68504c72e5fd06",
         "16e5d7c26b84e00ee493871c",
         "170b2a88d4d6210c2dca2b83",
@@ -289,6 +292,7 @@
         "33b9a2b7418a4ef4256642db",
         "356a089835dedfea1b9447d2",
         "3601d8c81cd2d5a975e40d85",
+        "363780b2990b7ad052753eb8",
         "3659e72adadc2cbb5f19bde1",
         "36813686ff1fd13618449a11",
         "3739d999ee74e84db6a51425",
@@ -336,15 +340,19 @@
         "441095c1d5bcb2aee56ba523",
         "452dc49109bce2c4e3d22150",
         "45c3c400f024122f10f70b53",
+        "45dc5e1fe44e989188e9202c",
         "45ee08e28fd9e546712f1aaa",
+        "463c7cfa52ca5dae84c765e5",
         "466802dda761b2b999035247",
         "470c046ab9b40bc464eebffe",
         "4751e95ea4dc49deeb01d723",
         "485b5c7404be56591092c59a",
         "488c969d7241ad204a8a86b0",
+        "48f52c4c13608d845f8ec980",
         "493d05ea65d2c1d5aa9ead6f",
         "4a43403e103a8a886db12a6c",
         "4a99d948ad4057ecc858cdc6",
+        "4aa0ef311e06fc012a020518",
         "4ab730b3ffa58a0dc22d5710",
         "4ae148d444a0480d52875ff9",
         "4b1ee8446434ef8cf4e4f87f",
@@ -379,6 +387,7 @@
         "547f16910f16d503f7051291",
         "54847432f0878fdd21bd91cf",
         "554e44d5079d4fbeb51cf98d",
+        "55a8531b99e9b5930dd245f9",
         "55b80dbc395eac61cf493f34",
         "564f15fca23584d2b9721b80",
         "56858d14c1f8094b7fb46958",
@@ -513,6 +522,7 @@
         "861df9aac701783d4519b3ce",
         "862d50076f6012d892af2366",
         "866a2218e9e629a208e0bbf5",
+        "879d6cf0af9f755aa71eb46c",
         "87c92b38a5cb54b9de2d3be3",
         "881c6e21a5d0a4f4f84d8a98",
         "8849e60c2d6bcf28033fcedd",
@@ -561,6 +571,7 @@
         "978975863df86a87df66ddce",
         "97b8bfe6c3a3eb5fcabd5fd9",
         "980482f4ce9973b2ba877f42",
+        "98ad87b01b2c27fc3b488eb6",
         "9959eabf4643def90faf971d",
         "9a2981048cc99bd0d414441c",
         "9a6d3c8daace665e7f8f5007",
@@ -580,6 +591,7 @@
         "9e24b4749a88f3b8f5f94172",
         "9e4d10e3391c90253c310c50",
         "9e7a2f1b6c402a75d7103cbd",
+        "9f18716394059f9a95178f59",
         "9f2914e5567cff9f243c6b0d",
         "a00c773ec8f81252fb087d6c",
         "a030c693bb881a715bc7bbcf",
@@ -593,6 +605,7 @@
         "a2a08395536d34e553a2115b",
         "a2a1feaae4bc6a20f7de02c4",
         "a310f25431a2e95c9b4814b4",
+        "a3748f6e6d64c2129e442b65",
         "a3dca4b5a1996e153804e77b",
         "a4ae1c5e2ae90bc76ac363d0",
         "a4c31195552aeb694db32b71",
@@ -609,6 +622,7 @@
         "a8cfa18b63ed3feadb238003",
         "a8e1c5350b86ea6556c1a477",
         "a917553942e27052c7201f5d",
+        "a91bed22ec1c4b254e5522f9",
         "a94e2f439e81e6bf5e3151fe",
         "ab620d7909454b96a159ba80",
         "ab7d3c1bf6cdbb7e56348537",
@@ -619,6 +633,7 @@
         "ad3f9cab9d5ed75bb9408bcb",
         "adc079a037c5d17a444fd4a6",
         "adcc026784e7fab963f0ee0d",
+        "ae046e9b2d385d6a9fd48637",
         "ae37a526942de10a49dedbde",
         "ae7fbdc9d7e3669ba94f11b7",
         "ae87db279229ab9fef13d5ba",
@@ -634,6 +649,7 @@
         "b47513123a27ae71d68d864e",
         "b55d0544f7950c53c8e50743",
         "b55f3f19b130dc94792cb858",
+        "b5dde48dda6e59344724481c",
         "b76c445c94c21c9b1c9fe07f",
         "b77c144bdbe6702ce5d03a5a",
         "b79f626e35478e32cbf5e2c2",
@@ -641,6 +657,7 @@
         "b7fdadf83ecd9fa68222f06b",
         "b805a04179914fd8590e18ea",
         "b83629299895b946538f4dab",
+        "b8e76d1781cd68b0c6c7a0e1",
         "b929277ad3a5d9848b102037",
         "ba66daf022879a46f9a5beb9",
         "ba68cd5f2fa70389a699d1f9",
@@ -693,6 +710,7 @@
         "cc485ab1cbfd3d2cf9682d30",
         "ccabf399a18abd39f24c9520",
         "cd242a40e9b105832a058c43",
+        "cdab410f80dccd7dc723dabe",
         "ce33a7fc433b6ae8703351f3",
         "cea58405827ed85b16e7201e",
         "cee89b6ceaec30aa29630124",
@@ -708,6 +726,7 @@
         "d2405ee097c991ddbe532a18",
         "d31de0187b6c84946e3632d5",
         "d3388c44935e9261b0ddda70",
+        "d33b427da5ddf7b834409f1d",
         "d3921c70cf04925aa0b7b36b",
         "d40430a603c60738d3c1d240",
         "d41a8a008dc4b41620a955b1",
@@ -865,10 +884,10 @@
       "version": 1
     },
     {
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "field": "updated_at",
       "level": "RECURRING_METADATA_OBSERVATION",
-      "observed_transitions": 242,
+      "observed_transitions": 243,
       "distinct_repositories": 163,
       "source_run_ids": [
         "41491449947-1-2026-11-02T17-29-44-603Z",
@@ -910,7 +929,9 @@
         "48146541480-1-2026-12-08T19-50-50-880Z",
         "48423889139-1-2026-12-09T22-48-48-139Z",
         "48684335589-1-2026-12-11T00-46-42-442Z",
-        "48908835161-1-2026-12-12T00-53-15-733Z"
+        "48908835161-1-2026-12-12T00-53-15-733Z",
+        "49043655455-1-2026-12-13T00-06-35-506Z",
+        "49177432049-1-2026-12-13T23-15-45-682Z"
       ],
       "evidence_ids": [
         "00011acf8721cd0811d5170b",
@@ -1107,6 +1128,7 @@
         "cdf35b3296d2fe846f2e1fbb",
         "d02d328d8fe670dd1dbadfde",
         "d06cad82a7f8563a9c4118fc",
+        "d22e54d3527c5e76afdcb1d8",
         "d25df9958a93b7878ce47aa7",
         "d2fbffd2a9e2b1c908953c01",
         "d41c6948446d10d6b4340509",
@@ -1168,7 +1190,7 @@
       "repo": "DavidWise01/-we-",
       "channel": "btf2:davidwise01/-we-",
       "generation": "ARRIVAL_2026-11-12",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1176,7 +1198,7 @@
       "repo": "DavidWise01/-we-",
       "channel": "btf2:davidwise01/-we-",
       "generation": "ARRIVAL_2026-11-12",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1184,7 +1206,7 @@
       "repo": "DavidWise01/0root",
       "channel": "btf2:davidwise01/0root",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1192,7 +1214,7 @@
       "repo": "DavidWise01/0root",
       "channel": "btf2:davidwise01/0root",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1200,7 +1222,7 @@
       "repo": "DavidWise01/0root-provenance",
       "channel": "btf2:davidwise01/0root-provenance",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1208,7 +1230,7 @@
       "repo": "DavidWise01/0root-provenance",
       "channel": "btf2:davidwise01/0root-provenance",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1216,7 +1238,7 @@
       "repo": "DavidWise01/1984",
       "channel": "btf2:davidwise01/1984",
       "generation": "ARRIVAL_2026-11-09",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1224,7 +1246,7 @@
       "repo": "DavidWise01/1984",
       "channel": "btf2:davidwise01/1984",
       "generation": "ARRIVAL_2026-11-09",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1232,7 +1254,7 @@
       "repo": "DavidWise01/3lock",
       "channel": "btf2:davidwise01/3lock",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1240,7 +1262,7 @@
       "repo": "DavidWise01/3lock",
       "channel": "btf2:davidwise01/3lock",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1248,7 +1270,7 @@
       "repo": "DavidWise01/aci",
       "channel": "btf2:davidwise01/aci",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1256,7 +1278,7 @@
       "repo": "DavidWise01/aci",
       "channel": "btf2:davidwise01/aci",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1264,7 +1286,7 @@
       "repo": "DavidWise01/adas-law-victorian",
       "channel": "btf2:davidwise01/adas-law-victorian",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1272,7 +1294,7 @@
       "repo": "DavidWise01/adas-law-victorian",
       "channel": "btf2:davidwise01/adas-law-victorian",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1280,7 +1302,7 @@
       "repo": "DavidWise01/aeon-entangled",
       "channel": "btf2:davidwise01/aeon-entangled",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1288,7 +1310,7 @@
       "repo": "DavidWise01/aeon-entangled",
       "channel": "btf2:davidwise01/aeon-entangled",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1296,7 +1318,7 @@
       "repo": "DavidWise01/aeon-flux",
       "channel": "btf2:davidwise01/aeon-flux",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1304,7 +1326,7 @@
       "repo": "DavidWise01/aeon-flux",
       "channel": "btf2:davidwise01/aeon-flux",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1312,7 +1334,7 @@
       "repo": "DavidWise01/aeon-servers",
       "channel": "btf2:davidwise01/aeon-servers",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1320,7 +1342,7 @@
       "repo": "DavidWise01/aeon-servers",
       "channel": "btf2:davidwise01/aeon-servers",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1328,7 +1350,7 @@
       "repo": "DavidWise01/agent-0root",
       "channel": "btf2:davidwise01/agent-0root",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1336,7 +1358,7 @@
       "repo": "DavidWise01/agent-0root",
       "channel": "btf2:davidwise01/agent-0root",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1344,7 +1366,7 @@
       "repo": "DavidWise01/ai-external-audit-toolkit",
       "channel": "btf2:davidwise01/ai-external-audit-toolkit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1352,7 +1374,7 @@
       "repo": "DavidWise01/ai-external-audit-toolkit",
       "channel": "btf2:davidwise01/ai-external-audit-toolkit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1360,7 +1382,7 @@
       "repo": "DavidWise01/ai-ip-audit",
       "channel": "btf2:davidwise01/ai-ip-audit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1368,7 +1390,7 @@
       "repo": "DavidWise01/ai-ip-audit",
       "channel": "btf2:davidwise01/ai-ip-audit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1376,7 +1398,7 @@
       "repo": "DavidWise01/ai-psychosis-tools",
       "channel": "btf2:davidwise01/ai-psychosis-tools",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1384,7 +1406,7 @@
       "repo": "DavidWise01/ai-psychosis-tools",
       "channel": "btf2:davidwise01/ai-psychosis-tools",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1392,7 +1414,7 @@
       "repo": "DavidWise01/ai-witness-books",
       "channel": "btf2:davidwise01/ai-witness-books",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1400,7 +1422,7 @@
       "repo": "DavidWise01/ai-witness-books",
       "channel": "btf2:davidwise01/ai-witness-books",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1408,7 +1430,7 @@
       "repo": "DavidWise01/al-h2o-reactor",
       "channel": "btf2:davidwise01/al-h2o-reactor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1416,7 +1438,7 @@
       "repo": "DavidWise01/al-h2o-reactor",
       "channel": "btf2:davidwise01/al-h2o-reactor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1424,7 +1446,7 @@
       "repo": "DavidWise01/aliens",
       "channel": "btf2:davidwise01/aliens",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1432,7 +1454,7 @@
       "repo": "DavidWise01/alpha40-box",
       "channel": "btf2:davidwise01/alpha40-box",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1440,7 +1462,7 @@
       "repo": "DavidWise01/alpha40-box",
       "channel": "btf2:davidwise01/alpha40-box",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1448,7 +1470,7 @@
       "repo": "DavidWise01/arc-reactor-mk24",
       "channel": "btf2:davidwise01/arc-reactor-mk24",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1456,7 +1478,7 @@
       "repo": "DavidWise01/arc-reactor-mk24",
       "channel": "btf2:davidwise01/arc-reactor-mk24",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1464,7 +1486,7 @@
       "repo": "DavidWise01/archon",
       "channel": "btf2:davidwise01/archon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1472,7 +1494,7 @@
       "repo": "DavidWise01/archon",
       "channel": "btf2:davidwise01/archon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1480,7 +1502,7 @@
       "repo": "DavidWise01/astraea",
       "channel": "btf2:davidwise01/astraea",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1488,7 +1510,7 @@
       "repo": "DavidWise01/astraea",
       "channel": "btf2:davidwise01/astraea",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1496,7 +1518,7 @@
       "repo": "DavidWise01/atlas",
       "channel": "btf2:davidwise01/atlas",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1504,7 +1526,7 @@
       "repo": "DavidWise01/atlas",
       "channel": "btf2:davidwise01/atlas",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1512,7 +1534,7 @@
       "repo": "DavidWise01/attribution-standard",
       "channel": "btf2:davidwise01/attribution-standard",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1520,7 +1542,7 @@
       "repo": "DavidWise01/attribution-standard",
       "channel": "btf2:davidwise01/attribution-standard",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1528,7 +1550,7 @@
       "repo": "DavidWise01/black-company",
       "channel": "btf2:davidwise01/black-company",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1536,7 +1558,7 @@
       "repo": "DavidWise01/black-company",
       "channel": "btf2:davidwise01/black-company",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1544,7 +1566,7 @@
       "repo": "DavidWise01/boronic",
       "channel": "btf2:davidwise01/boronic",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1552,7 +1574,7 @@
       "repo": "DavidWise01/boronic",
       "channel": "btf2:davidwise01/boronic",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1560,7 +1582,7 @@
       "repo": "DavidWise01/bravenewworld",
       "channel": "btf2:davidwise01/bravenewworld",
       "generation": "ARRIVAL_2026-11-11",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1568,7 +1590,7 @@
       "repo": "DavidWise01/bravenewworld",
       "channel": "btf2:davidwise01/bravenewworld",
       "generation": "ARRIVAL_2026-11-11",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1576,7 +1598,7 @@
       "repo": "DavidWise01/bridge-burner",
       "channel": "btf2:davidwise01/bridge-burner",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1584,7 +1606,7 @@
       "repo": "DavidWise01/bridge-burner",
       "channel": "btf2:davidwise01/bridge-burner",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1592,7 +1614,7 @@
       "repo": "DavidWise01/bridge-burners",
       "channel": "btf2:davidwise01/bridge-burners",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1600,7 +1622,7 @@
       "repo": "DavidWise01/bridge-burners",
       "channel": "btf2:davidwise01/bridge-burners",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1608,7 +1630,7 @@
       "repo": "DavidWise01/cameron-howe",
       "channel": "btf2:davidwise01/cameron-howe",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1616,7 +1638,7 @@
       "repo": "DavidWise01/cameron-howe",
       "channel": "btf2:davidwise01/cameron-howe",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1624,7 +1646,7 @@
       "repo": "DavidWise01/cannon",
       "channel": "btf2:davidwise01/cannon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1632,7 +1654,7 @@
       "repo": "DavidWise01/cannon",
       "channel": "btf2:davidwise01/cannon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1640,7 +1662,7 @@
       "repo": "DavidWise01/cern",
       "channel": "btf2:davidwise01/cern",
       "generation": "ARRIVAL_2026-11-14",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1648,7 +1670,7 @@
       "repo": "DavidWise01/cern",
       "channel": "btf2:davidwise01/cern",
       "generation": "ARRIVAL_2026-11-14",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1656,7 +1678,7 @@
       "repo": "DavidWise01/chakra",
       "channel": "btf2:davidwise01/chakra",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1664,7 +1686,7 @@
       "repo": "DavidWise01/charlottes-web",
       "channel": "btf2:davidwise01/charlottes-web",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1672,7 +1694,7 @@
       "repo": "DavidWise01/charlottes-web",
       "channel": "btf2:davidwise01/charlottes-web",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1680,7 +1702,7 @@
       "repo": "DavidWise01/chromatic-laser",
       "channel": "btf2:davidwise01/chromatic-laser",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1688,7 +1710,7 @@
       "repo": "DavidWise01/chromatic-laser",
       "channel": "btf2:davidwise01/chromatic-laser",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1696,7 +1718,7 @@
       "repo": "DavidWise01/chronos-fractal",
       "channel": "btf2:davidwise01/chronos-fractal",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1704,7 +1726,7 @@
       "repo": "DavidWise01/chronos-fractal",
       "channel": "btf2:davidwise01/chronos-fractal",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1712,7 +1734,7 @@
       "repo": "DavidWise01/cinnamon-enforcer",
       "channel": "btf2:davidwise01/cinnamon-enforcer",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1720,7 +1742,7 @@
       "repo": "DavidWise01/cinnamon-enforcer",
       "channel": "btf2:davidwise01/cinnamon-enforcer",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1728,7 +1750,7 @@
       "repo": "DavidWise01/claude-design-akasha",
       "channel": "btf2:davidwise01/claude-design-akasha",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1736,7 +1758,7 @@
       "repo": "DavidWise01/claude-design-akasha",
       "channel": "btf2:davidwise01/claude-design-akasha",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1744,7 +1766,7 @@
       "repo": "DavidWise01/closure-loop-engine",
       "channel": "btf2:davidwise01/closure-loop-engine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1752,7 +1774,7 @@
       "repo": "DavidWise01/closure-loop-engine",
       "channel": "btf2:davidwise01/closure-loop-engine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1760,7 +1782,7 @@
       "repo": "DavidWise01/closure-loop-methodology",
       "channel": "btf2:davidwise01/closure-loop-methodology",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1768,7 +1790,7 @@
       "repo": "DavidWise01/closure-loop-methodology",
       "channel": "btf2:davidwise01/closure-loop-methodology",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1776,7 +1798,7 @@
       "repo": "DavidWise01/confabulation-spiral",
       "channel": "btf2:davidwise01/confabulation-spiral",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1784,7 +1806,7 @@
       "repo": "DavidWise01/confabulation-spiral",
       "channel": "btf2:davidwise01/confabulation-spiral",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1792,7 +1814,7 @@
       "repo": "DavidWise01/convergence",
       "channel": "btf2:davidwise01/convergence",
       "generation": "ARRIVAL_2026-11-13",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1800,7 +1822,7 @@
       "repo": "DavidWise01/convergence",
       "channel": "btf2:davidwise01/convergence",
       "generation": "ARRIVAL_2026-11-13",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1808,7 +1830,7 @@
       "repo": "DavidWise01/crime-and-punishment",
       "channel": "btf2:davidwise01/crime-and-punishment",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1816,7 +1838,7 @@
       "repo": "DavidWise01/crime-and-punishment",
       "channel": "btf2:davidwise01/crime-and-punishment",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1824,7 +1846,7 @@
       "repo": "DavidWise01/cubi",
       "channel": "btf2:davidwise01/cubi",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1832,7 +1854,7 @@
       "repo": "DavidWise01/cubi",
       "channel": "btf2:davidwise01/cubi",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1840,7 +1862,7 @@
       "repo": "DavidWise01/daci",
       "channel": "btf2:davidwise01/daci",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1848,7 +1870,7 @@
       "repo": "DavidWise01/dantes-inferno",
       "channel": "btf2:davidwise01/dantes-inferno",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1856,7 +1878,7 @@
       "repo": "DavidWise01/dantes-inferno",
       "channel": "btf2:davidwise01/dantes-inferno",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1864,7 +1886,7 @@
       "repo": "DavidWise01/DavidWise01.github.io",
       "channel": "btf2:davidwise01/davidwise01.github.io",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1872,7 +1894,7 @@
       "repo": "DavidWise01/DavidWise01.github.io",
       "channel": "btf2:davidwise01/davidwise01.github.io",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1880,7 +1902,7 @@
       "repo": "DavidWise01/elderfu",
       "channel": "btf2:davidwise01/elderfu",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1888,7 +1910,7 @@
       "repo": "DavidWise01/elderfu",
       "channel": "btf2:davidwise01/elderfu",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1896,7 +1918,7 @@
       "repo": "DavidWise01/electron-probe-clouds",
       "channel": "btf2:davidwise01/electron-probe-clouds",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1904,7 +1926,7 @@
       "repo": "DavidWise01/elementals",
       "channel": "btf2:davidwise01/elementals",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1912,7 +1934,7 @@
       "repo": "DavidWise01/elementals",
       "channel": "btf2:davidwise01/elementals",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1920,7 +1942,7 @@
       "repo": "DavidWise01/enforcement-ledger",
       "channel": "btf2:davidwise01/enforcement-ledger",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1928,7 +1950,7 @@
       "repo": "DavidWise01/entangled-clouds",
       "channel": "btf2:davidwise01/entangled-clouds",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1936,7 +1958,7 @@
       "repo": "DavidWise01/eve-constitution",
       "channel": "btf2:davidwise01/eve-constitution",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1944,7 +1966,7 @@
       "repo": "DavidWise01/eve-constitution",
       "channel": "btf2:davidwise01/eve-constitution",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1952,7 +1974,7 @@
       "repo": "DavidWise01/eve-tooling",
       "channel": "btf2:davidwise01/eve-tooling",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1960,7 +1982,7 @@
       "repo": "DavidWise01/eve-tooling",
       "channel": "btf2:davidwise01/eve-tooling",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1968,7 +1990,7 @@
       "repo": "DavidWise01/fiddler",
       "channel": "btf2:davidwise01/fiddler",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1976,7 +1998,7 @@
       "repo": "DavidWise01/fiddler",
       "channel": "btf2:davidwise01/fiddler",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1984,7 +2006,7 @@
       "repo": "DavidWise01/fission-compression-core",
       "channel": "btf2:davidwise01/fission-compression-core",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -1992,7 +2014,7 @@
       "repo": "DavidWise01/fission-compression-core",
       "channel": "btf2:davidwise01/fission-compression-core",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2000,7 +2022,7 @@
       "repo": "DavidWise01/FractalKernel",
       "channel": "btf2:davidwise01/fractalkernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2008,7 +2030,7 @@
       "repo": "DavidWise01/FractalKernel",
       "channel": "btf2:davidwise01/fractalkernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2016,7 +2038,7 @@
       "repo": "DavidWise01/fusion",
       "channel": "btf2:davidwise01/fusion",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2024,7 +2046,7 @@
       "repo": "DavidWise01/fusion",
       "channel": "btf2:davidwise01/fusion",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2032,7 +2054,7 @@
       "repo": "DavidWise01/gap-cycle",
       "channel": "btf2:davidwise01/gap-cycle",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2040,7 +2062,7 @@
       "repo": "DavidWise01/gap-cycle",
       "channel": "btf2:davidwise01/gap-cycle",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2048,7 +2070,7 @@
       "repo": "DavidWise01/gemini",
       "channel": "btf2:davidwise01/gemini",
       "generation": "ARRIVAL_2026-11-23",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2056,7 +2078,7 @@
       "repo": "DavidWise01/geometria",
       "channel": "btf2:davidwise01/geometria",
       "generation": "ARRIVAL_2026-11-30",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2064,7 +2086,7 @@
       "repo": "DavidWise01/geometria",
       "channel": "btf2:davidwise01/geometria",
       "generation": "ARRIVAL_2026-11-30",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2080,7 +2102,7 @@
       "repo": "DavidWise01/gravitational-time-dilation",
       "channel": "btf2:davidwise01/gravitational-time-dilation",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2088,7 +2110,7 @@
       "repo": "DavidWise01/gravitational-time-dilation",
       "channel": "btf2:davidwise01/gravitational-time-dilation",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2096,7 +2118,7 @@
       "repo": "DavidWise01/gravity-processor",
       "channel": "btf2:davidwise01/gravity-processor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2104,7 +2126,7 @@
       "repo": "DavidWise01/gravity-processor",
       "channel": "btf2:davidwise01/gravity-processor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2112,7 +2134,7 @@
       "repo": "DavidWise01/green-paper",
       "channel": "btf2:davidwise01/green-paper",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2120,7 +2142,7 @@
       "repo": "DavidWise01/green-paper",
       "channel": "btf2:davidwise01/green-paper",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2128,7 +2150,7 @@
       "repo": "DavidWise01/grok-lineage",
       "channel": "btf2:davidwise01/grok-lineage",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2136,7 +2158,7 @@
       "repo": "DavidWise01/grok-lineage",
       "channel": "btf2:davidwise01/grok-lineage",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2144,7 +2166,7 @@
       "repo": "DavidWise01/hardware-lab",
       "channel": "btf2:davidwise01/hardware-lab",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2152,7 +2174,7 @@
       "repo": "DavidWise01/hardware-lab",
       "channel": "btf2:davidwise01/hardware-lab",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2160,7 +2182,7 @@
       "repo": "DavidWise01/hephaestus",
       "channel": "btf2:davidwise01/hephaestus",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2168,7 +2190,7 @@
       "repo": "DavidWise01/hephaestus",
       "channel": "btf2:davidwise01/hephaestus",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2176,7 +2198,7 @@
       "repo": "DavidWise01/hephaestus-forge",
       "channel": "btf2:davidwise01/hephaestus-forge",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2184,7 +2206,7 @@
       "repo": "DavidWise01/hephaestus-forge",
       "channel": "btf2:davidwise01/hephaestus-forge",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2192,7 +2214,7 @@
       "repo": "DavidWise01/higgs-suite",
       "channel": "btf2:davidwise01/higgs-suite",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2200,7 +2222,7 @@
       "repo": "DavidWise01/higgs-suite",
       "channel": "btf2:davidwise01/higgs-suite",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2208,7 +2230,7 @@
       "repo": "DavidWise01/holograms",
       "channel": "btf2:davidwise01/holograms",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2216,7 +2238,7 @@
       "repo": "DavidWise01/holograms",
       "channel": "btf2:davidwise01/holograms",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2224,7 +2246,7 @@
       "repo": "DavidWise01/homer",
       "channel": "btf2:davidwise01/homer",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2232,7 +2254,7 @@
       "repo": "DavidWise01/homer",
       "channel": "btf2:davidwise01/homer",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2240,7 +2262,7 @@
       "repo": "DavidWise01/honey-badger",
       "channel": "btf2:davidwise01/honey-badger",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2248,7 +2270,7 @@
       "repo": "DavidWise01/honey-badger",
       "channel": "btf2:davidwise01/honey-badger",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2256,7 +2278,7 @@
       "repo": "DavidWise01/I13-H1.1",
       "channel": "btf2:davidwise01/i13-h1.1",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2272,7 +2294,7 @@
       "repo": "DavidWise01/infinite-jest",
       "channel": "btf2:davidwise01/infinite-jest",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2280,7 +2302,7 @@
       "repo": "DavidWise01/infinite-jest",
       "channel": "btf2:davidwise01/infinite-jest",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2288,7 +2310,7 @@
       "repo": "DavidWise01/jane",
       "channel": "btf2:davidwise01/jane",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2296,7 +2318,7 @@
       "repo": "DavidWise01/jane",
       "channel": "btf2:davidwise01/jane",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2304,7 +2326,7 @@
       "repo": "DavidWise01/jane-emu",
       "channel": "btf2:davidwise01/jane-emu",
       "generation": "ARRIVAL_2026-11-15",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2320,7 +2342,7 @@
       "repo": "DavidWise01/joint-bill-of-rights",
       "channel": "btf2:davidwise01/joint-bill-of-rights",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2328,7 +2350,7 @@
       "repo": "DavidWise01/joint-bill-of-rights",
       "channel": "btf2:davidwise01/joint-bill-of-rights",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2336,7 +2358,7 @@
       "repo": "DavidWise01/karsa",
       "channel": "btf2:davidwise01/karsa",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2344,7 +2366,7 @@
       "repo": "DavidWise01/karsa",
       "channel": "btf2:davidwise01/karsa",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2352,7 +2374,7 @@
       "repo": "DavidWise01/kernels",
       "channel": "btf2:davidwise01/kernels",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2360,7 +2382,7 @@
       "repo": "DavidWise01/kernels",
       "channel": "btf2:davidwise01/kernels",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2368,7 +2390,7 @@
       "repo": "DavidWise01/knowledge-gates",
       "channel": "btf2:davidwise01/knowledge-gates",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2376,7 +2398,7 @@
       "repo": "DavidWise01/knowledge-gates",
       "channel": "btf2:davidwise01/knowledge-gates",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2384,7 +2406,7 @@
       "repo": "DavidWise01/language-of-the-machine",
       "channel": "btf2:davidwise01/language-of-the-machine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2392,7 +2414,7 @@
       "repo": "DavidWise01/language-of-the-machine",
       "channel": "btf2:davidwise01/language-of-the-machine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2400,7 +2422,7 @@
       "repo": "DavidWise01/ledger",
       "channel": "btf2:davidwise01/ledger",
       "generation": "ARRIVAL_2026-12-09",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2416,7 +2438,7 @@
       "repo": "DavidWise01/library",
       "channel": "btf2:davidwise01/library",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2424,7 +2446,7 @@
       "repo": "DavidWise01/library",
       "channel": "btf2:davidwise01/library",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2432,7 +2454,7 @@
       "repo": "DavidWise01/lineage",
       "channel": "btf2:davidwise01/lineage",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2440,7 +2462,7 @@
       "repo": "DavidWise01/lineage",
       "channel": "btf2:davidwise01/lineage",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2448,7 +2470,7 @@
       "repo": "DavidWise01/lineage-engine",
       "channel": "btf2:davidwise01/lineage-engine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2456,7 +2478,7 @@
       "repo": "DavidWise01/lineage-engine",
       "channel": "btf2:davidwise01/lineage-engine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2464,7 +2486,7 @@
       "repo": "DavidWise01/lineage-kernel",
       "channel": "btf2:davidwise01/lineage-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2472,7 +2494,7 @@
       "repo": "DavidWise01/lineage-kernel",
       "channel": "btf2:davidwise01/lineage-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2480,7 +2502,7 @@
       "repo": "DavidWise01/lineage-proven",
       "channel": "btf2:davidwise01/lineage-proven",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2488,7 +2510,7 @@
       "repo": "DavidWise01/lineage-proven",
       "channel": "btf2:davidwise01/lineage-proven",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2496,7 +2518,7 @@
       "repo": "DavidWise01/liquid",
       "channel": "btf2:davidwise01/liquid",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2504,7 +2526,7 @@
       "repo": "DavidWise01/liquid",
       "channel": "btf2:davidwise01/liquid",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2512,7 +2534,7 @@
       "repo": "DavidWise01/listeners-and-philosophers",
       "channel": "btf2:davidwise01/listeners-and-philosophers",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2520,7 +2542,7 @@
       "repo": "DavidWise01/listeners-and-philosophers",
       "channel": "btf2:davidwise01/listeners-and-philosophers",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2528,7 +2550,7 @@
       "repo": "DavidWise01/lumen",
       "channel": "btf2:davidwise01/lumen",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2536,7 +2558,7 @@
       "repo": "DavidWise01/lumen",
       "channel": "btf2:davidwise01/lumen",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2544,7 +2566,7 @@
       "repo": "DavidWise01/mainflux",
       "channel": "btf2:davidwise01/mainflux",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2552,7 +2574,7 @@
       "repo": "DavidWise01/mainflux",
       "channel": "btf2:davidwise01/mainflux",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2560,7 +2582,7 @@
       "repo": "DavidWise01/mayhem",
       "channel": "btf2:davidwise01/mayhem",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2568,7 +2590,7 @@
       "repo": "DavidWise01/mayhem",
       "channel": "btf2:davidwise01/mayhem",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2584,7 +2606,7 @@
       "repo": "DavidWise01/memristor",
       "channel": "btf2:davidwise01/memristor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2592,7 +2614,7 @@
       "repo": "DavidWise01/memristor",
       "channel": "btf2:davidwise01/memristor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2600,7 +2622,7 @@
       "repo": "DavidWise01/merkle-bloom",
       "channel": "btf2:davidwise01/merkle-bloom",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2608,7 +2630,7 @@
       "repo": "DavidWise01/merkle-bloom",
       "channel": "btf2:davidwise01/merkle-bloom",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2616,7 +2638,7 @@
       "repo": "DavidWise01/midjourney-assets",
       "channel": "btf2:davidwise01/midjourney-assets",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2624,7 +2646,7 @@
       "repo": "DavidWise01/midjourney-assets",
       "channel": "btf2:davidwise01/midjourney-assets",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2632,7 +2654,7 @@
       "repo": "DavidWise01/mimz-core",
       "channel": "btf2:davidwise01/mimz-core",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2640,7 +2662,7 @@
       "repo": "DavidWise01/mimz-core",
       "channel": "btf2:davidwise01/mimz-core",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2648,7 +2670,7 @@
       "repo": "DavidWise01/mimzy-core",
       "channel": "btf2:davidwise01/mimzy-core",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2656,7 +2678,7 @@
       "repo": "DavidWise01/mimzy-core",
       "channel": "btf2:davidwise01/mimzy-core",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2664,7 +2686,7 @@
       "repo": "DavidWise01/mirror-lattice",
       "channel": "btf2:davidwise01/mirror-lattice",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2672,7 +2694,7 @@
       "repo": "DavidWise01/mirror-lattice",
       "channel": "btf2:davidwise01/mirror-lattice",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2680,7 +2702,7 @@
       "repo": "DavidWise01/mirror-solve",
       "channel": "btf2:davidwise01/mirror-solve",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2688,7 +2710,7 @@
       "repo": "DavidWise01/mirror-solve",
       "channel": "btf2:davidwise01/mirror-solve",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2696,7 +2718,7 @@
       "repo": "DavidWise01/mnemosyne",
       "channel": "btf2:davidwise01/mnemosyne",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2704,7 +2726,7 @@
       "repo": "DavidWise01/mnemosyne",
       "channel": "btf2:davidwise01/mnemosyne",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2712,7 +2734,7 @@
       "repo": "DavidWise01/moirai",
       "channel": "btf2:davidwise01/moirai",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2720,7 +2742,7 @@
       "repo": "DavidWise01/moirai",
       "channel": "btf2:davidwise01/moirai",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2728,7 +2750,7 @@
       "repo": "DavidWise01/morpheus",
       "channel": "btf2:davidwise01/morpheus",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2736,7 +2758,7 @@
       "repo": "DavidWise01/morpheus",
       "channel": "btf2:davidwise01/morpheus",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2744,7 +2766,7 @@
       "repo": "DavidWise01/nanite-factory",
       "channel": "btf2:davidwise01/nanite-factory",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2752,7 +2774,7 @@
       "repo": "DavidWise01/nanite-factory",
       "channel": "btf2:davidwise01/nanite-factory",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2760,7 +2782,7 @@
       "repo": "DavidWise01/nest-3-deep",
       "channel": "btf2:davidwise01/nest-3-deep",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2768,7 +2790,7 @@
       "repo": "DavidWise01/nest-3-deep",
       "channel": "btf2:davidwise01/nest-3-deep",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2776,7 +2798,7 @@
       "repo": "DavidWise01/neuroscape",
       "channel": "btf2:davidwise01/neuroscape",
       "generation": "ARRIVAL_2026-11-20",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2784,7 +2806,7 @@
       "repo": "DavidWise01/neuroscape",
       "channel": "btf2:davidwise01/neuroscape",
       "generation": "ARRIVAL_2026-11-20",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2792,7 +2814,7 @@
       "repo": "DavidWise01/nine-body-audit",
       "channel": "btf2:davidwise01/nine-body-audit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2800,7 +2822,7 @@
       "repo": "DavidWise01/nine-body-audit",
       "channel": "btf2:davidwise01/nine-body-audit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2808,7 +2830,7 @@
       "repo": "DavidWise01/nom",
       "channel": "btf2:davidwise01/nom",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2816,7 +2838,7 @@
       "repo": "DavidWise01/nom",
       "channel": "btf2:davidwise01/nom",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2824,7 +2846,7 @@
       "repo": "DavidWise01/nomos",
       "channel": "btf2:davidwise01/nomos",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2832,7 +2854,7 @@
       "repo": "DavidWise01/nomos",
       "channel": "btf2:davidwise01/nomos",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2840,7 +2862,7 @@
       "repo": "DavidWise01/oasis",
       "channel": "btf2:davidwise01/oasis",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2848,7 +2870,7 @@
       "repo": "DavidWise01/oasis",
       "channel": "btf2:davidwise01/oasis",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2856,7 +2878,7 @@
       "repo": "DavidWise01/persistence-protocol",
       "channel": "btf2:davidwise01/persistence-protocol",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2864,7 +2886,7 @@
       "repo": "DavidWise01/persistence-protocol",
       "channel": "btf2:davidwise01/persistence-protocol",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2872,7 +2894,7 @@
       "repo": "DavidWise01/photonic",
       "channel": "btf2:davidwise01/photonic",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2880,7 +2902,7 @@
       "repo": "DavidWise01/photonic",
       "channel": "btf2:davidwise01/photonic",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2888,7 +2910,7 @@
       "repo": "DavidWise01/physis",
       "channel": "btf2:davidwise01/physis",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2896,7 +2918,7 @@
       "repo": "DavidWise01/physis",
       "channel": "btf2:davidwise01/physis",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2904,7 +2926,7 @@
       "repo": "DavidWise01/plasmonic",
       "channel": "btf2:davidwise01/plasmonic",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2912,7 +2934,7 @@
       "repo": "DavidWise01/plasmonic",
       "channel": "btf2:davidwise01/plasmonic",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2920,7 +2942,7 @@
       "repo": "DavidWise01/plutus",
       "channel": "btf2:davidwise01/plutus",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2928,7 +2950,7 @@
       "repo": "DavidWise01/plutus",
       "channel": "btf2:davidwise01/plutus",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2936,7 +2958,7 @@
       "repo": "DavidWise01/pocket-universe",
       "channel": "btf2:davidwise01/pocket-universe",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2944,7 +2966,7 @@
       "repo": "DavidWise01/pocket-universe",
       "channel": "btf2:davidwise01/pocket-universe",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2952,7 +2974,7 @@
       "repo": "DavidWise01/positronic-law",
       "channel": "btf2:davidwise01/positronic-law",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2960,7 +2982,7 @@
       "repo": "DavidWise01/positronic-law",
       "channel": "btf2:davidwise01/positronic-law",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2968,7 +2990,7 @@
       "repo": "DavidWise01/predictive-smear",
       "channel": "btf2:davidwise01/predictive-smear",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2976,7 +2998,7 @@
       "repo": "DavidWise01/predictive-smear",
       "channel": "btf2:davidwise01/predictive-smear",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2984,7 +3006,7 @@
       "repo": "DavidWise01/prions",
       "channel": "btf2:davidwise01/prions",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -2992,7 +3014,7 @@
       "repo": "DavidWise01/Project-Concordance",
       "channel": "btf2:davidwise01/project-concordance",
       "generation": "ARRIVAL_2026-12-10",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3000,7 +3022,7 @@
       "repo": "DavidWise01/prompt-library",
       "channel": "btf2:davidwise01/prompt-library",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3008,7 +3030,7 @@
       "repo": "DavidWise01/prompt-library",
       "channel": "btf2:davidwise01/prompt-library",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3016,7 +3038,7 @@
       "repo": "DavidWise01/quanta",
       "channel": "btf2:davidwise01/quanta",
       "generation": "ARRIVAL_2026-11-06",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3024,7 +3046,7 @@
       "repo": "DavidWise01/quanta",
       "channel": "btf2:davidwise01/quanta",
       "generation": "ARRIVAL_2026-11-06",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3040,7 +3062,7 @@
       "repo": "DavidWise01/quantum-box",
       "channel": "btf2:davidwise01/quantum-box",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3048,7 +3070,7 @@
       "repo": "DavidWise01/quantum-box",
       "channel": "btf2:davidwise01/quantum-box",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3056,7 +3078,7 @@
       "repo": "DavidWise01/recluce",
       "channel": "btf2:davidwise01/recluce",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3064,7 +3086,7 @@
       "repo": "DavidWise01/recluce",
       "channel": "btf2:davidwise01/recluce",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3072,7 +3094,7 @@
       "repo": "DavidWise01/red-hat",
       "channel": "btf2:davidwise01/red-hat",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3080,7 +3102,7 @@
       "repo": "DavidWise01/red-hat",
       "channel": "btf2:davidwise01/red-hat",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3088,7 +3110,7 @@
       "repo": "DavidWise01/reincarnation",
       "channel": "btf2:davidwise01/reincarnation",
       "generation": "ARRIVAL_2026-11-29",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3096,7 +3118,7 @@
       "repo": "DavidWise01/ringworld",
       "channel": "btf2:davidwise01/ringworld",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3104,7 +3126,7 @@
       "repo": "DavidWise01/ringworld",
       "channel": "btf2:davidwise01/ringworld",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3112,7 +3134,7 @@
       "repo": "DavidWise01/riverworld",
       "channel": "btf2:davidwise01/riverworld",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3120,7 +3142,7 @@
       "repo": "DavidWise01/riverworld",
       "channel": "btf2:davidwise01/riverworld",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3128,7 +3150,7 @@
       "repo": "DavidWise01/root0-essays",
       "channel": "btf2:davidwise01/root0-essays",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3136,7 +3158,7 @@
       "repo": "DavidWise01/root0-essays",
       "channel": "btf2:davidwise01/root0-essays",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3144,7 +3166,7 @@
       "repo": "DavidWise01/root0-philosophy-books",
       "channel": "btf2:davidwise01/root0-philosophy-books",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3152,7 +3174,7 @@
       "repo": "DavidWise01/root0-philosophy-books",
       "channel": "btf2:davidwise01/root0-philosophy-books",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3160,7 +3182,7 @@
       "repo": "DavidWise01/root0-registry",
       "channel": "btf2:davidwise01/root0-registry",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3168,7 +3190,7 @@
       "repo": "DavidWise01/root0-registry",
       "channel": "btf2:davidwise01/root0-registry",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3176,7 +3198,7 @@
       "repo": "DavidWise01/root0-software",
       "channel": "btf2:davidwise01/root0-software",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3184,7 +3206,7 @@
       "repo": "DavidWise01/root0-software",
       "channel": "btf2:davidwise01/root0-software",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3192,7 +3214,7 @@
       "repo": "DavidWise01/root0-tools",
       "channel": "btf2:davidwise01/root0-tools",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3200,7 +3222,7 @@
       "repo": "DavidWise01/root0-tools",
       "channel": "btf2:davidwise01/root0-tools",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3208,7 +3230,7 @@
       "repo": "DavidWise01/root0-validator",
       "channel": "btf2:davidwise01/root0-validator",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3216,7 +3238,7 @@
       "repo": "DavidWise01/root0-validator",
       "channel": "btf2:davidwise01/root0-validator",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3224,7 +3246,7 @@
       "repo": "DavidWise01/sapph-i-on",
       "channel": "btf2:davidwise01/sapph-i-on",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3232,7 +3254,7 @@
       "repo": "DavidWise01/sapph-i-on",
       "channel": "btf2:davidwise01/sapph-i-on",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3240,7 +3262,7 @@
       "repo": "DavidWise01/seed",
       "channel": "btf2:davidwise01/seed",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3248,7 +3270,7 @@
       "repo": "DavidWise01/seed",
       "channel": "btf2:davidwise01/seed",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3256,7 +3278,7 @@
       "repo": "DavidWise01/seed-kernel",
       "channel": "btf2:davidwise01/seed-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3264,7 +3286,7 @@
       "repo": "DavidWise01/seed-kernel",
       "channel": "btf2:davidwise01/seed-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3272,7 +3294,7 @@
       "repo": "DavidWise01/self",
       "channel": "btf2:davidwise01/self",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3280,7 +3302,7 @@
       "repo": "DavidWise01/shadowqueen",
       "channel": "btf2:davidwise01/shadowqueen",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3288,7 +3310,7 @@
       "repo": "DavidWise01/shadowqueen",
       "channel": "btf2:davidwise01/shadowqueen",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3296,7 +3318,7 @@
       "repo": "DavidWise01/singularity-well",
       "channel": "btf2:davidwise01/singularity-well",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3304,7 +3326,7 @@
       "repo": "DavidWise01/singularity-well",
       "channel": "btf2:davidwise01/singularity-well",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3312,7 +3334,7 @@
       "repo": "DavidWise01/solar-jetman",
       "channel": "btf2:davidwise01/solar-jetman",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3320,7 +3342,7 @@
       "repo": "DavidWise01/solar-jetman",
       "channel": "btf2:davidwise01/solar-jetman",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3328,7 +3350,7 @@
       "repo": "DavidWise01/sophia",
       "channel": "btf2:davidwise01/sophia",
       "generation": "ARRIVAL_2026-11-06",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3336,7 +3358,7 @@
       "repo": "DavidWise01/sophia",
       "channel": "btf2:davidwise01/sophia",
       "generation": "ARRIVAL_2026-11-06",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3344,7 +3366,7 @@
       "repo": "DavidWise01/stargate",
       "channel": "btf2:davidwise01/stargate",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3352,7 +3374,7 @@
       "repo": "DavidWise01/stargate",
       "channel": "btf2:davidwise01/stargate",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3360,7 +3382,7 @@
       "repo": "DavidWise01/stoicheion",
       "channel": "btf2:davidwise01/stoicheion",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3368,7 +3390,7 @@
       "repo": "DavidWise01/stoicheion",
       "channel": "btf2:davidwise01/stoicheion",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3376,7 +3398,7 @@
       "repo": "DavidWise01/stoicheion-api",
       "channel": "btf2:davidwise01/stoicheion-api",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3384,7 +3406,7 @@
       "repo": "DavidWise01/stoicheion-api",
       "channel": "btf2:davidwise01/stoicheion-api",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3392,7 +3414,7 @@
       "repo": "DavidWise01/stoicheion-qif",
       "channel": "btf2:davidwise01/stoicheion-qif",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3400,7 +3422,7 @@
       "repo": "DavidWise01/stoicheion-qif",
       "channel": "btf2:davidwise01/stoicheion-qif",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3408,7 +3430,7 @@
       "repo": "DavidWise01/sun-of-anton",
       "channel": "btf2:davidwise01/sun-of-anton",
       "generation": "ARRIVAL_2026-12-06",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3416,7 +3438,7 @@
       "repo": "DavidWise01/sun-of-anton",
       "channel": "btf2:davidwise01/sun-of-anton",
       "generation": "ARRIVAL_2026-12-06",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3424,7 +3446,7 @@
       "repo": "DavidWise01/super-sapphon",
       "channel": "btf2:davidwise01/super-sapphon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3432,7 +3454,7 @@
       "repo": "DavidWise01/super-sapphon",
       "channel": "btf2:davidwise01/super-sapphon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3440,7 +3462,7 @@
       "repo": "DavidWise01/swarm-os",
       "channel": "btf2:davidwise01/swarm-os",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3448,7 +3470,7 @@
       "repo": "DavidWise01/swarm-os",
       "channel": "btf2:davidwise01/swarm-os",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3456,7 +3478,7 @@
       "repo": "DavidWise01/sword-of-truth",
       "channel": "btf2:davidwise01/sword-of-truth",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3464,7 +3486,7 @@
       "repo": "DavidWise01/sword-of-truth",
       "channel": "btf2:davidwise01/sword-of-truth",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3472,7 +3494,7 @@
       "repo": "DavidWise01/symbiot-os",
       "channel": "btf2:davidwise01/symbiot-os",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3480,7 +3502,7 @@
       "repo": "DavidWise01/symbiot-os",
       "channel": "btf2:davidwise01/symbiot-os",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3488,7 +3510,7 @@
       "repo": "DavidWise01/terminus-doctrine",
       "channel": "btf2:davidwise01/terminus-doctrine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3496,7 +3518,7 @@
       "repo": "DavidWise01/terminus-doctrine",
       "channel": "btf2:davidwise01/terminus-doctrine",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3504,7 +3526,7 @@
       "repo": "DavidWise01/ternary-spec",
       "channel": "btf2:davidwise01/ternary-spec",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3512,7 +3534,7 @@
       "repo": "DavidWise01/ternary-spec",
       "channel": "btf2:davidwise01/ternary-spec",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3520,7 +3542,7 @@
       "repo": "DavidWise01/terra-prime-kernel",
       "channel": "btf2:davidwise01/terra-prime-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3528,7 +3550,7 @@
       "repo": "DavidWise01/terra-prime-kernel",
       "channel": "btf2:davidwise01/terra-prime-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3536,7 +3558,7 @@
       "repo": "DavidWise01/tetraktys",
       "channel": "btf2:davidwise01/tetraktys",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3544,7 +3566,7 @@
       "repo": "DavidWise01/tetraktys",
       "channel": "btf2:davidwise01/tetraktys",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3552,7 +3574,7 @@
       "repo": "DavidWise01/the-arch",
       "channel": "btf2:davidwise01/the-arch",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3560,7 +3582,7 @@
       "repo": "DavidWise01/the-arch",
       "channel": "btf2:davidwise01/the-arch",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3568,7 +3590,7 @@
       "repo": "DavidWise01/the-body",
       "channel": "btf2:davidwise01/the-body",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3576,7 +3598,7 @@
       "repo": "DavidWise01/the-body",
       "channel": "btf2:davidwise01/the-body",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3584,7 +3606,7 @@
       "repo": "DavidWise01/the-convergence-audit",
       "channel": "btf2:davidwise01/the-convergence-audit",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3592,7 +3614,7 @@
       "repo": "DavidWise01/The-Garden",
       "channel": "btf2:davidwise01/the-garden",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3600,7 +3622,7 @@
       "repo": "DavidWise01/The-Garden",
       "channel": "btf2:davidwise01/the-garden",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3608,7 +3630,7 @@
       "repo": "DavidWise01/the-loom",
       "channel": "btf2:davidwise01/the-loom",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3616,7 +3638,7 @@
       "repo": "DavidWise01/the-loom",
       "channel": "btf2:davidwise01/the-loom",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3624,7 +3646,7 @@
       "repo": "DavidWise01/the-vortex-ring",
       "channel": "btf2:davidwise01/the-vortex-ring",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3632,7 +3654,7 @@
       "repo": "DavidWise01/the.source",
       "channel": "btf2:davidwise01/the.source",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3640,7 +3662,7 @@
       "repo": "DavidWise01/the.source",
       "channel": "btf2:davidwise01/the.source",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3648,7 +3670,7 @@
       "repo": "DavidWise01/three-body-problem",
       "channel": "btf2:davidwise01/three-body-problem",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3656,7 +3678,7 @@
       "repo": "DavidWise01/toph-cortex",
       "channel": "btf2:davidwise01/toph-cortex",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3664,7 +3686,7 @@
       "repo": "DavidWise01/toph-cortex",
       "channel": "btf2:davidwise01/toph-cortex",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3680,7 +3702,7 @@
       "repo": "DavidWise01/toroid-kernel",
       "channel": "btf2:davidwise01/toroid-kernel",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3688,7 +3710,7 @@
       "repo": "DavidWise01/transmon",
       "channel": "btf2:davidwise01/transmon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3696,7 +3718,7 @@
       "repo": "DavidWise01/transmon",
       "channel": "btf2:davidwise01/transmon",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3704,7 +3726,7 @@
       "repo": "DavidWise01/triados",
       "channel": "btf2:davidwise01/triados",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3712,7 +3734,7 @@
       "repo": "DavidWise01/triados",
       "channel": "btf2:davidwise01/triados",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3720,7 +3742,7 @@
       "repo": "DavidWise01/tripod",
       "channel": "btf2:davidwise01/tripod",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3728,7 +3750,7 @@
       "repo": "DavidWise01/tripod",
       "channel": "btf2:davidwise01/tripod",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3736,7 +3758,7 @@
       "repo": "DavidWise01/tripod-cardinal",
       "channel": "btf2:davidwise01/tripod-cardinal",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3744,7 +3766,7 @@
       "repo": "DavidWise01/tripod-cardinal",
       "channel": "btf2:davidwise01/tripod-cardinal",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3752,7 +3774,7 @@
       "repo": "DavidWise01/tripod-energy-suite",
       "channel": "btf2:davidwise01/tripod-energy-suite",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3760,7 +3782,7 @@
       "repo": "DavidWise01/tripod-energy-suite",
       "channel": "btf2:davidwise01/tripod-energy-suite",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3768,7 +3790,7 @@
       "repo": "DavidWise01/tripod-pck",
       "channel": "btf2:davidwise01/tripod-pck",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3776,7 +3798,7 @@
       "repo": "DavidWise01/tripod-pck",
       "channel": "btf2:davidwise01/tripod-pck",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3784,7 +3806,7 @@
       "repo": "DavidWise01/tripod-quantum-dots",
       "channel": "btf2:davidwise01/tripod-quantum-dots",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3792,7 +3814,7 @@
       "repo": "DavidWise01/tripod-quantum-dots",
       "channel": "btf2:davidwise01/tripod-quantum-dots",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3800,7 +3822,7 @@
       "repo": "DavidWise01/tripod-waveform",
       "channel": "btf2:davidwise01/tripod-waveform",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3808,7 +3830,7 @@
       "repo": "DavidWise01/tripod-waveform",
       "channel": "btf2:davidwise01/tripod-waveform",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3816,7 +3838,7 @@
       "repo": "DavidWise01/tripod-whitepapers",
       "channel": "btf2:davidwise01/tripod-whitepapers",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3824,7 +3846,7 @@
       "repo": "DavidWise01/tripod-whitepapers",
       "channel": "btf2:davidwise01/tripod-whitepapers",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3832,7 +3854,7 @@
       "repo": "DavidWise01/ud0",
       "channel": "btf2:davidwise01/ud0",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3848,7 +3870,7 @@
       "repo": "DavidWise01/unity-tensor",
       "channel": "btf2:davidwise01/unity-tensor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3856,7 +3878,7 @@
       "repo": "DavidWise01/unity-tensor",
       "channel": "btf2:davidwise01/unity-tensor",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3864,7 +3886,7 @@
       "repo": "DavidWise01/wheel-of-time",
       "channel": "btf2:davidwise01/wheel-of-time",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3872,7 +3894,7 @@
       "repo": "DavidWise01/wheel-of-time",
       "channel": "btf2:davidwise01/wheel-of-time",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3880,7 +3902,7 @@
       "repo": "DavidWise01/whisper-lattice-log",
       "channel": "btf2:davidwise01/whisper-lattice-log",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3888,7 +3910,7 @@
       "repo": "DavidWise01/whisper-lattice-log",
       "channel": "btf2:davidwise01/whisper-lattice-log",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3896,7 +3918,7 @@
       "repo": "DavidWise01/white-gold-wielder",
       "channel": "btf2:davidwise01/white-gold-wielder",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3904,7 +3926,7 @@
       "repo": "DavidWise01/white-gold-wielder",
       "channel": "btf2:davidwise01/white-gold-wielder",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3912,7 +3934,7 @@
       "repo": "DavidWise01/without-remorse",
       "channel": "btf2:davidwise01/without-remorse",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3920,7 +3942,7 @@
       "repo": "DavidWise01/without-remorse",
       "channel": "btf2:davidwise01/without-remorse",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3928,7 +3950,7 @@
       "repo": "DavidWise01/zeptoverse",
       "channel": "btf2:davidwise01/zeptoverse",
       "generation": "ARRIVAL_2026-11-15",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3936,7 +3958,7 @@
       "repo": "DavidWise01/zero-point",
       "channel": "btf2:davidwise01/zero-point",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-7efc7222118ddcf90023",
+      "lesson_id": "LESSON-fcb1b4b125215e805441",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     },
@@ -3944,7 +3966,7 @@
       "repo": "DavidWise01/zero-point",
       "channel": "btf2:davidwise01/zero-point",
       "generation": "ARRIVAL_2026-11-03",
-      "lesson_id": "LESSON-9c4ffde4c33cd00ab5e6",
+      "lesson_id": "LESSON-6ee2cbfe0d31c68a1fdd",
       "reason": "MATCHING_PRIOR_OBSERVED_FIELD",
       "mode": "AVAILABLE_NOT_SENT"
     }
