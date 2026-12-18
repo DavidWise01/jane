@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-12-18T13:21:51.557Z",
+  "generated_at": "2026-12-18T22:26:02.077Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -2295,6 +2295,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/claude-design-akasha",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/claude-geometria",
+      "formic": "FORMIC-a86d7f2d1d53213f",
+      "channel": "btf2:davidwise01/claude-geometria",
+      "first_seen": "2026-12-18T13:21:51.503Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/claude-geometria",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
