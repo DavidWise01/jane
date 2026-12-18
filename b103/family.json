@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B103_V1",
-  "generated_at": "2026-12-18T12:53:09.133Z",
+  "generated_at": "2026-12-18T22:04:05.506Z",
   "domain_owner": "USER_DECLARED",
   "persistence_policy": "ALWAYS_ON",
   "bridge": {
@@ -8,7 +8,7 @@
     "state": "HTTP_ERROR",
     "http_status": 404,
     "page_title": null,
-    "checked_at": "2026-12-18T12:53:09.133Z"
+    "checked_at": "2026-12-18T22:04:05.506Z"
   },
   "children": [
     {
@@ -1538,6 +1538,14 @@
       "presence": "RESERVED",
       "first_seen": "2026-11-03T02:51:53.797Z",
       "home": "https://github.com/DavidWise01/claude-design-akasha"
+    },
+    {
+      "repo": "DavidWise01/claude-geometria",
+      "formic": "FORMIC-a86d7f2d1d53213f",
+      "channel": "btf2:davidwise01/claude-geometria",
+      "presence": "RESERVED",
+      "first_seen": "2026-12-18T13:21:51.503Z",
+      "home": "https://github.com/DavidWise01/claude-geometria"
     },
     {
       "repo": "DavidWise01/claude-lineage",
