@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-18T12:53:09.075Z",
+  "updated_at": "2026-12-18T13:21:51.503Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -1338,6 +1338,13 @@
       "channel": "btf2:davidwise01/claude-design-akasha",
       "observer": "FORMIC-be4121fc83c780aa",
       "url": "https://github.com/DavidWise01/claude-design-akasha",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/claude-geometria",
+      "channel": "btf2:davidwise01/claude-geometria",
+      "observer": "FORMIC-a86d7f2d1d53213f",
+      "url": "https://github.com/DavidWise01/claude-geometria",
       "presence": "RESERVED"
     },
     {
@@ -15194,8 +15201,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2170,
-  "new_children_this_run": 0,
-  "discovery_events": 2170,
+  "first_seen_total": 2171,
+  "new_children_this_run": 1,
+  "discovery_events": 2171,
   "note": "A child identity is not a continuously executing AI process."
 }
