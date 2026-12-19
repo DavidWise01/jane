@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-12-19T12:45:42.983Z",
+  "generated_at": "2026-12-19T21:40:32.508Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -10383,6 +10383,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/rna-world",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/roblox",
+      "formic": "FORMIC-262541d4e572167b",
+      "channel": "btf2:davidwise01/roblox",
+      "first_seen": "2026-12-19T17:12:18.856Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/roblox",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
