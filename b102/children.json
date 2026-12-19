@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-19T16:53:17.879Z",
+  "updated_at": "2026-12-19T17:12:18.856Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -6056,6 +6056,13 @@
       "channel": "btf2:davidwise01/rna-world",
       "observer": "FORMIC-6d13a1d005489825",
       "url": "https://github.com/DavidWise01/rna-world",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/roblox",
+      "channel": "btf2:davidwise01/roblox",
+      "observer": "FORMIC-262541d4e572167b",
+      "url": "https://github.com/DavidWise01/roblox",
       "presence": "RESERVED"
     },
     {
@@ -15201,8 +15208,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2171,
-  "new_children_this_run": 0,
-  "discovery_events": 2171,
+  "first_seen_total": 2172,
+  "new_children_this_run": 1,
+  "discovery_events": 2172,
   "note": "A child identity is not a continuously executing AI process."
 }
