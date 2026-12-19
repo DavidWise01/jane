@@ -1,7 +1,7 @@
 {
   "schema": "HON184_B89_V1",
   "mission": "HEGEMON M001 / Internet Time Dilation",
-  "generated_at": "2026-12-18T15:50:26.824Z",
+  "generated_at": "2026-12-19T15:02:59.295Z",
   "status": "DERIVED_GITHUB_PUBLIC_METADATA",
   "slot_count": 184,
   "pin_count": 2171,
@@ -2117,7 +2117,7 @@
       "agent_id": "FORMIC-a86d7f2d1d53213f",
       "hon184_slot": 102,
       "band": "O",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
@@ -4471,7 +4471,7 @@
       "agent_id": "FORMIC-2316e5a42e17bd40",
       "hon184_slot": 109,
       "band": "O",
-      "observation_status": "UNCHANGED",
+      "observation_status": "CHANGED",
       "archived": false,
       "fork": false
     },
@@ -21620,7 +21620,7 @@
       "agent_id": "FORMIC-953ef0a0ee7de7de",
       "hon184_slot": 57,
       "band": "H",
-      "observation_status": "CHANGED",
+      "observation_status": "UNCHANGED",
       "archived": false,
       "fork": false
     },
