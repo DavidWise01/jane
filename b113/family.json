@@ -1,9 +1,9 @@
 {
   "schema": "JANE_B113_GRANDMOTHER_CONTINUITY_V1",
-  "generated_at": "2026-12-19T12:50:00.373Z",
+  "generated_at": "2026-12-19T17:22:16.834Z",
   "source": "B112 stable hex + B102 append-only discovery events",
   "scope": "PUBLIC_REPOS_ONLY",
-  "member_count": 2171,
+  "member_count": 2172,
   "cohorts": {
     "ARRIVAL_2026-11-12": 1,
     "ARRIVAL_2026-11-03": 2147,
@@ -21,9 +21,10 @@
     "ARRIVAL_2026-12-10": 1,
     "ARRIVAL_2026-11-06": 2,
     "ARRIVAL_2026-11-29": 1,
+    "ARRIVAL_2026-12-19": 1,
     "ARRIVAL_2026-12-06": 1
   },
-  "unknown_lineage_count": 2171,
+  "unknown_lineage_count": 2172,
   "members": [
     {
       "repo": "DavidWise01/-we-",
@@ -15589,6 +15590,24 @@
       },
       "first_seen": "2026-11-03T02:51:53.797Z",
       "generation": "ARRIVAL_2026-11-03",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/roblox",
+      "formic": "FORMIC-262541d4e572167b",
+      "channel": "btf2:davidwise01/roblox",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -10,
+        "sector": 1
+      },
+      "first_seen": "2026-12-19T17:12:18.856Z",
+      "generation": "ARRIVAL_2026-12-19",
       "lineage": {
         "parent_repo": null,
         "parentage": "UNKNOWN"
