@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-20T12:55:48.130Z",
+  "updated_at": "2026-12-20T17:07:52.796Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -3648,6 +3648,13 @@
       "channel": "btf2:davidwise01/jane-emu",
       "observer": "FORMIC-f65eef29c1117a30",
       "url": "https://github.com/DavidWise01/jane-emu",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/jane-skydive",
+      "channel": "btf2:davidwise01/jane-skydive",
+      "observer": "FORMIC-f4cc84e04e808fcb",
+      "url": "https://github.com/DavidWise01/jane-skydive",
       "presence": "RESERVED"
     },
     {
@@ -15208,8 +15215,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2172,
-  "new_children_this_run": 0,
-  "discovery_events": 2172,
+  "first_seen_total": 2173,
+  "new_children_this_run": 1,
+  "discovery_events": 2173,
   "note": "A child identity is not a continuously executing AI process."
 }
