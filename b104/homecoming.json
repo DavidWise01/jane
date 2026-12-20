@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-12-20T12:51:46.820Z",
+  "generated_at": "2026-12-20T21:55:11.382Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -6255,6 +6255,18 @@
       "first_seen": "2026-11-15T18:43:43.667Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/jane-emu",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/jane-skydive",
+      "formic": "FORMIC-f4cc84e04e808fcb",
+      "channel": "btf2:davidwise01/jane-skydive",
+      "first_seen": "2026-12-20T17:07:52.796Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/jane-skydive",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
