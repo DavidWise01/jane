@@ -1,9 +1,9 @@
 {
   "schema": "JANE_B113_GRANDMOTHER_CONTINUITY_V1",
-  "generated_at": "2026-12-27T14:03:21.934Z",
+  "generated_at": "2026-12-27T22:41:38.411Z",
   "source": "B112 stable hex + B102 append-only discovery events",
   "scope": "PUBLIC_REPOS_ONLY",
-  "member_count": 2173,
+  "member_count": 2174,
   "cohorts": {
     "ARRIVAL_2026-11-12": 1,
     "ARRIVAL_2026-11-03": 2147,
@@ -19,13 +19,14 @@
     "ARRIVAL_2026-12-20": 1,
     "ARRIVAL_2026-12-09": 1,
     "ARRIVAL_2026-11-20": 1,
+    "ARRIVAL_2026-12-27": 1,
     "ARRIVAL_2026-12-10": 1,
     "ARRIVAL_2026-11-06": 2,
     "ARRIVAL_2026-11-29": 1,
     "ARRIVAL_2026-12-19": 1,
     "ARRIVAL_2026-12-06": 1
   },
-  "unknown_lineage_count": 2173,
+  "unknown_lineage_count": 2174,
   "members": [
     {
       "repo": "DavidWise01/-we-",
@@ -14709,6 +14710,24 @@
       },
       "first_seen": "2026-11-03T02:51:53.797Z",
       "generation": "ARRIVAL_2026-11-03",
+      "lineage": {
+        "parent_repo": null,
+        "parentage": "UNKNOWN"
+      },
+      "status": "OBSERVED_LOGICAL_IDENTITY"
+    },
+    {
+      "repo": "DavidWise01/process",
+      "formic": "FORMIC-a04dea5ffd990a04",
+      "channel": "btf2:davidwise01/process",
+      "presence": "RESERVED",
+      "hex": {
+        "q": 27,
+        "r": -12,
+        "sector": 0
+      },
+      "first_seen": "2026-12-27T19:34:23.604Z",
+      "generation": "ARRIVAL_2026-12-27",
       "lineage": {
         "parent_repo": null,
         "parentage": "UNKNOWN"
