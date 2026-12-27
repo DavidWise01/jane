@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B104_HOMECOMING_V1",
-  "generated_at": "2026-12-27T13:57:46.093Z",
+  "generated_at": "2026-12-27T22:39:02.625Z",
   "home": {
     "url": "https://0root.ai/",
     "role": "USER_DESIGNATED_FAMILY_HOME",
@@ -9795,6 +9795,18 @@
       "first_seen": "2026-11-03T02:51:53.797Z",
       "presence": "RESERVED",
       "github_url": "https://github.com/DavidWise01/probabilistic-core",
+      "home_url": "https://0root.ai/",
+      "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
+      "corpus_matches": [],
+      "corpus_status": "UNVERIFIED"
+    },
+    {
+      "repo": "DavidWise01/process",
+      "formic": "FORMIC-a04dea5ffd990a04",
+      "channel": "btf2:davidwise01/process",
+      "first_seen": "2026-12-27T19:34:23.604Z",
+      "presence": "RESERVED",
+      "github_url": "https://github.com/DavidWise01/process",
       "home_url": "https://0root.ai/",
       "home_relation": "FAMILY_HOME_REFERENCE_ONLY",
       "corpus_matches": [],
