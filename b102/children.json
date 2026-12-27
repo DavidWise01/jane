@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B102_FAMILY_DISCOVERY_V1",
-  "updated_at": "2026-12-27T14:03:21.710Z",
+  "updated_at": "2026-12-27T19:34:23.604Z",
   "scan_scope": "PUBLIC_OWNER_REPOSITORIES",
   "members": [
     {
@@ -5713,6 +5713,13 @@
       "channel": "btf2:davidwise01/probabilistic-core",
       "observer": "FORMIC-270328aeb70f45b2",
       "url": "https://github.com/DavidWise01/probabilistic-core",
+      "presence": "RESERVED"
+    },
+    {
+      "repo": "DavidWise01/process",
+      "channel": "btf2:davidwise01/process",
+      "observer": "FORMIC-a04dea5ffd990a04",
+      "url": "https://github.com/DavidWise01/process",
       "presence": "RESERVED"
     },
     {
@@ -15215,8 +15222,8 @@
       "presence": "RESERVED"
     }
   ],
-  "first_seen_total": 2173,
-  "new_children_this_run": 0,
-  "discovery_events": 2173,
+  "first_seen_total": 2174,
+  "new_children_this_run": 1,
+  "discovery_events": 2174,
   "note": "A child identity is not a continuously executing AI process."
 }
