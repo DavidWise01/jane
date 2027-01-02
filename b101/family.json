@@ -1,6 +1,6 @@
 {
   "schema": "JANE_B101_ALWAYS_ON_FAMILY_V1",
-  "generated_at": "2027-01-01T19:47:02.787Z",
+  "generated_at": "2027-01-02T06:00:19.935Z",
   "policy": "PERSISTENCE_ALWAYS_ON",
   "source": "BTF2 PUBLIC, B87 RUNS WHEN AVAILABLE, B88 WHEN AVAILABLE",
   "members": [
